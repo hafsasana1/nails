@@ -1,0 +1,60 @@
+<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ec4899"/>
+      <stop offset="50%" stop-color="#d946ef"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <linearGradient id="nailGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fce7f3"/>
+      <stop offset="40%" stop-color="#fbcfe8"/>
+      <stop offset="100%" stop-color="#f9a8d4"/>
+    </linearGradient>
+    <linearGradient id="tipGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#fdf2f8"/>
+    </linearGradient>
+    <radialGradient id="shineGrad" cx="50%" cy="30%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  
+  <!-- Background with rounded corners -->
+  <rect width="64" height="64" rx="14" fill="url(#bgGradient)"/>
+  
+  <!-- Main nail shape (almond/oval) -->
+  <g transform="translate(32, 32)">
+    <!-- Nail body -->
+    <ellipse cx="0" cy="2" rx="12" ry="18" fill="url(#nailGrad)" stroke="#f472b6" stroke-width="1.5"/>
+    
+    <!-- French tip -->
+    <path d="M -10 -12 Q 0 -16 10 -12 L 10 -8 Q 0 -10 -10 -8 Z" fill="url(#tipGrad)" opacity="0.9"/>
+    
+    <!-- Shine effect -->
+    <ellipse cx="-3" cy="-4" rx="6" ry="10" fill="url(#shineGrad)" opacity="0.6"/>
+    
+    <!-- Cuticle base -->
+    <ellipse cx="0" cy="18" rx="11" ry="4" fill="#f9a8d4" opacity="0.5"/>
+  </g>
+  
+  <!-- Sparkle decorations -->
+  <g opacity="0.9">
+    <!-- Top left sparkle -->
+    <path d="M 16 14 L 17 16 L 16 18 L 15 16 Z" fill="#fef3c7"/>
+    <path d="M 14 16 L 16 17 L 18 16 L 16 15 Z" fill="#fef3c7"/>
+    
+    <!-- Top right sparkle -->
+    <path d="M 48 12 L 49 13.5 L 48 15 L 47 13.5 Z" fill="#fef3c7"/>
+    <path d="M 46.5 13.5 L 48 14.5 L 49.5 13.5 L 48 12.5 Z" fill="#fef3c7"/>
+    
+    <!-- Bottom right sparkle -->
+    <path d="M 50 48 L 51 49.5 L 50 51 L 49 49.5 Z" fill="#fef3c7"/>
+    <path d="M 48.5 49.5 L 50 50.5 L 51.5 49.5 L 50 48.5 Z" fill="#fef3c7"/>
+  </g>
+  
+  <!-- Small decorative dots -->
+  <circle cx="20" cy="48" r="1.5" fill="#fde68a" opacity="0.8"/>
+  <circle cx="44" cy="20" r="1.5" fill="#fde68a" opacity="0.8"/>
+  <circle cx="14" cy="52" r="1" fill="#fef3c7" opacity="0.7"/>
+</svg>
