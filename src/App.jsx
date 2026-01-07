@@ -17,6 +17,7 @@ import Disclaimer from '@/pages/Disclaimer';
 import NailHealthGuide from '@/pages/blog/NailHealthGuide';
 import SeasonalNailCareGuide from '@/pages/blog/SeasonalNailCareGuide';
 import NailColorMatchingGuide from '@/pages/blog/NailColorMatchingGuide';
+import SolarPinkAndWhiteNails from '@/pages/blog/SolarPinkAndWhiteNails';
 
 function App() {
   return (
@@ -34,6 +35,7 @@ function App() {
               <Route path="/blog/nail-health-guide" element={<NailHealthGuide />} />
               <Route path="/blog/seasonal-nail-care-guide" element={<SeasonalNailCareGuide />} />
               <Route path="/blog/nail-color-matching-guide" element={<NailColorMatchingGuide />} />
+              <Route path="/blog/solar-pink-and-white-nails" element={<SolarPinkAndWhiteNails />} />
               <Route path="/about" element={<About />} />
               <Route path="/contact" element={<Contact />} />
               <Route path="/privacy" element={<Privacy />} />
