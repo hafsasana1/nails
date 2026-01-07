@@ -8,6 +8,17 @@ import { Link } from 'react-router-dom';
 const blogPosts = [
   {
     id: 1,
+    title: 'The Ultimate Guide to Seasonal Nail Care: Protecting Your Manicure Year-Round',
+    excerpt: 'Discover how to adapt your nail care routine for every season. Expert tips for protecting nails in winter, spring, summer, and fall for long-lasting health and beauty.',
+    date: '2026-01-07',
+    readTime: '20 min read',
+    category: 'Seasonal Care',
+    slug: '/blog/seasonal-nail-care-guide',
+    image: 'https://images.unsplash.com/photo-1632345031435-8727f6897d53',
+    wordCount: '1,800+'
+  },
+  {
+    id: 2,
     title: 'Understanding Nail Health: The Complete Guide to Stronger, Healthier Nails',
     excerpt: 'Master nail health with our comprehensive guide. Learn about nail anatomy, common problems, care routines, nutrition tips, and expert advice for achieving naturally strong and beautiful nails.',
     date: '2025-01-05',
@@ -18,7 +29,7 @@ const blogPosts = [
     wordCount: '2,800+'
   },
   {
-    id: 2,
+    id: 3,
     title: 'Understanding Hair Porosity: A Complete Guide',
     excerpt: 'Learn how to determine your hair porosity and why it matters for choosing the right products. Discover the float test, care tips for all porosity types, and expert product recommendations.',
     date: '2025-12-15',
