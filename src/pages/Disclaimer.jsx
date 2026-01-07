@@ -7,8 +7,8 @@ const Disclaimer = () => {
   return (
     <>
       <Helmet>
-        <title>Disclaimer - Hair Routine Generator</title>
-        <meta name="description" content="Read Hair Routine Generator's disclaimer to understand the limitations of our hair care advice and recommendations." />
+        <title>Disclaimer - Nail Routine Generator</title>
+        <meta name="description" content="Read Nail Routine Generator's disclaimer to understand the limitations of our nail care advice and recommendations." />
         <meta name="robots" content="index, follow" />
         <link rel="canonical" href="https://hairroutinegen.com/disclaimer" />
       </Helmet>
@@ -21,37 +21,37 @@ const Disclaimer = () => {
             className="space-y-8"
           >
             <div className="text-center space-y-4">
-              <div className="w-16 h-16 bg-gradient-to-r from-amber-500 to-orange-400 rounded-full flex items-center justify-center mx-auto">
+              <div className="w-16 h-16 bg-gradient-to-r from-pink-500 to-purple-400 rounded-full flex items-center justify-center mx-auto">
                 <AlertTriangle className="w-8 h-8 text-white" />
               </div>
               <h1 className="text-4xl md:text-5xl font-bold text-gray-900">Disclaimer</h1>
-              <p className="text-gray-600">Last Updated: December 2025</p>
+              <p className="text-gray-600">Last Updated: January 2026</p>
             </div>
 
             <div className="bg-white rounded-2xl shadow-lg p-8 space-y-8">
               <section className="space-y-4">
                 <h2 className="text-2xl font-bold text-gray-900">1. General Information</h2>
                 <p className="text-gray-700 leading-relaxed">
-                  The information provided on Hair Routine Generator ("Website") is for general informational and educational purposes only. All information on the Website is provided in good faith, however, we make no representation or warranty of any kind, express or implied, regarding the accuracy, adequacy, validity, reliability, availability, or completeness of any information on the Website.
+                  The information provided on Nail Routine Generator ("Website") is for general informational and educational purposes only. All information on the Website is provided in good faith, however, we make no representation or warranty of any kind, express or implied, regarding the accuracy, adequacy, validity, reliability, availability, or completeness of any information on the Website.
                 </p>
               </section>
 
               <section className="space-y-4">
                 <h2 className="text-2xl font-bold text-gray-900">2. Not Professional Advice</h2>
                 <p className="text-gray-700 leading-relaxed">
-                  The content on this Website is not intended to be a substitute for professional medical advice, diagnosis, or treatment. Hair care recommendations provided through our quiz and content are based on general guidelines and may not be suitable for everyone.
+                  The content on this Website is not intended to be a substitute for professional medical advice, diagnosis, or treatment. Nail care recommendations provided through our quiz and content are based on general guidelines and may not be suitable for everyone.
                 </p>
-                <div className="bg-amber-50 p-6 rounded-xl space-y-2">
-                  <p className="text-gray-700"><span className="font-semibold">Medical Conditions:</span> If you have any scalp conditions, hair loss concerns, or other medical issues, please consult a dermatologist or healthcare professional.</p>
-                  <p className="text-gray-700"><span className="font-semibold">Allergies:</span> Always perform a patch test before using any new hair care product recommended on this Website.</p>
-                  <p className="text-gray-700"><span className="font-semibold">Individual Results:</span> Hair care results may vary based on individual hair type, health, and other factors.</p>
+                <div className="bg-pink-50 p-6 rounded-xl space-y-2">
+                  <p className="text-gray-700"><span className="font-semibold">Medical Conditions:</span> If you have any nail conditions, skin concerns, or other medical issues, please consult a dermatologist or healthcare professional.</p>
+                  <p className="text-gray-700"><span className="font-semibold">Allergies:</span> Always perform a patch test before using any new nail care product recommended on this Website.</p>
+                  <p className="text-gray-700"><span className="font-semibold">Individual Results:</span> Nail care results may vary based on individual nail type, health, and other factors.</p>
                 </div>
               </section>
 
               <section className="space-y-4">
                 <h2 className="text-2xl font-bold text-gray-900">3. Product Recommendations</h2>
                 <p className="text-gray-700 leading-relaxed">
-                  Product recommendations on this Website are based on general hair care principles and user preferences. We do not guarantee specific results from any products mentioned. Some links on our Website may be affiliate links, meaning we may earn a commission if you make a purchase through these links at no additional cost to you.
+                  Product recommendations on this Website are based on general nail care principles and user preferences. We do not guarantee specific results from any products mentioned. Some links on our Website may be affiliate links, meaning we may earn a commission if you make a purchase through these links at no additional cost to you.
                 </p>
               </section>
 

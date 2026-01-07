@@ -7,8 +7,8 @@ const Terms = () => {
   return (
     <>
       <Helmet>
-        <title>Terms of Service - Hair Routine Generator</title>
-        <meta name="description" content="Read Hair Routine Generator's terms of service to understand the rules and regulations for using our AI-powered hair care platform." />
+        <title>Terms of Service - Nail Routine Generator</title>
+        <meta name="description" content="Read Nail Routine Generator's terms of service to understand the rules and regulations for using our AI-powered nail care platform." />
         <meta name="robots" content="index, follow" />
         <link rel="canonical" href="https://hairroutinegen.com/terms" />
       </Helmet>
@@ -22,7 +22,7 @@ const Terms = () => {
           >
             {/* Header */}
             <div className="text-center space-y-4">
-              <div className="w-16 h-16 bg-gradient-to-r from-green-500 to-yellow-400 rounded-full flex items-center justify-center mx-auto">
+              <div className="w-16 h-16 bg-gradient-to-r from-pink-500 to-purple-400 rounded-full flex items-center justify-center mx-auto">
                 <FileText className="w-8 h-8 text-white" />
               </div>
               <h1 className="text-4xl md:text-5xl font-bold text-gray-900">Terms of Service</h1>
@@ -34,14 +34,14 @@ const Terms = () => {
               <section className="space-y-4">
                 <h2 className="text-2xl font-bold text-gray-900">1. Acceptance of Terms</h2>
                 <p className="text-gray-700 leading-relaxed">
-                  By accessing and using Hair Routine Generator's website and services, you accept and agree to be bound by the terms and provision of this agreement. If you do not agree to abide by the above, please do not use this service.
+                  By accessing and using Nail Routine Generator's website and services, you accept and agree to be bound by the terms and provision of this agreement. If you do not agree to abide by the above, please do not use this service.
                 </p>
               </section>
 
               <section className="space-y-4">
                 <h2 className="text-2xl font-bold text-gray-900">2. Use License</h2>
                 <p className="text-gray-700 leading-relaxed">
-                  Permission is granted to temporarily access and use Hair Routine Generator's services for personal, non-commercial use only. This is the grant of a license, not a transfer of title, and under this license you may not:
+                  Permission is granted to temporarily access and use Nail Routine Generator's services for personal, non-commercial use only. This is the grant of a license, not a transfer of title, and under this license you may not:
                 </p>
                 <div className="space-y-3 ml-6">
                   <p className="text-gray-700">• Modify or copy the materials</p>
@@ -55,11 +55,11 @@ const Terms = () => {
               <section className="space-y-4">
                 <h2 className="text-2xl font-bold text-gray-900">3. Service Description</h2>
                 <p className="text-gray-700 leading-relaxed">
-                  Hair Routine Generator provides AI-powered personalized hair care routine recommendations. Our service includes:
+                  Nail Routine Generator provides AI-powered personalized nail care routine recommendations. Our service includes:
                 </p>
-                <div className="bg-green-50 p-6 rounded-xl space-y-2">
-                  <p className="text-gray-700">• A comprehensive hair care quiz</p>
-                  <p className="text-gray-700">• AI-generated personalized hair care routines</p>
+                <div className="bg-pink-50 p-6 rounded-xl space-y-2">
+                  <p className="text-gray-700">• A comprehensive nail care quiz</p>
+                  <p className="text-gray-700">• AI-generated personalized nail care routines</p>
                   <p className="text-gray-700">• Product recommendations and care tips</p>
                   <p className="text-gray-700">• Educational content and blog articles</p>
                 </div>
@@ -68,12 +68,12 @@ const Terms = () => {
               <section className="space-y-4">
                 <h2 className="text-2xl font-bold text-gray-900">4. Disclaimer</h2>
                 <p className="text-gray-700 leading-relaxed">
-                  The materials on Hair Routine Generator's website are provided on an 'as is' basis. Hair Routine Generator makes no warranties, expressed or implied, and hereby disclaims and negates all other warranties including, without limitation, implied warranties or conditions of merchantability, fitness for a particular purpose, or non-infringement of intellectual property or other violation of rights.
+                  The materials on Nail Routine Generator's website are provided on an 'as is' basis. Nail Routine Generator makes no warranties, expressed or implied, and hereby disclaims and negates all other warranties including, without limitation, implied warranties or conditions of merchantability, fitness for a particular purpose, or non-infringement of intellectual property or other violation of rights.
                 </p>
-                <div className="bg-yellow-50 p-6 rounded-xl">
-                  <p className="text-gray-700 font-semibold mb-2">Medical Disclaimer:</p>
+                <div className="bg-purple-50 p-6 rounded-xl">
+                  <p className="text-gray-700 font-semibold mb-2">Health Disclaimer:</p>
                   <p className="text-gray-700">
-                    Hair Routine Generator's recommendations are for informational purposes only and do not constitute medical advice. If you have concerns about your hair or scalp health, please consult with a qualified healthcare professional or licensed dermatologist.
+                    Nail Routine Generator's recommendations are for informational purposes only and do not constitute medical advice. If you have concerns about your nail or skin health, please consult with a qualified healthcare professional or licensed dermatologist.
                   </p>
                 </div>
               </section>

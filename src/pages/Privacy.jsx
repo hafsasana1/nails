@@ -7,8 +7,8 @@ const Privacy = () => {
   return (
     <>
       <Helmet>
-        <title>Privacy Policy - Hair Routine Generator</title>
-        <meta name="description" content="Read Hair Routine Generator's privacy policy to understand how we collect, use, and protect your personal information." />
+        <title>Privacy Policy - Nail Routine Generator</title>
+        <meta name="description" content="Read Nail Routine Generator's privacy policy to understand how we collect, use, and protect your personal information." />
         <meta name="robots" content="index, follow" />
         <link rel="canonical" href="https://hairroutinegen.com/privacy" />
       </Helmet>
@@ -22,7 +22,7 @@ const Privacy = () => {
           >
             {/* Header */}
             <div className="text-center space-y-4">
-              <div className="w-16 h-16 bg-gradient-to-r from-green-500 to-yellow-400 rounded-full flex items-center justify-center mx-auto">
+              <div className="w-16 h-16 bg-gradient-to-r from-pink-500 to-purple-400 rounded-full flex items-center justify-center mx-auto">
                 <Shield className="w-8 h-8 text-white" />
               </div>
               <h1 className="text-4xl md:text-5xl font-bold text-gray-900">Privacy Policy</h1>
@@ -34,7 +34,7 @@ const Privacy = () => {
               <section className="space-y-4">
                 <h2 className="text-2xl font-bold text-gray-900">1. Introduction</h2>
                 <p className="text-gray-700 leading-relaxed">
-                  Welcome to Hair Routine Generator. We respect your privacy and are committed to protecting your personal data. This privacy policy will inform you about how we look after your personal data when you visit our website and tell you about your privacy rights and how the law protects you.
+                  Welcome to Nail Routine Generator. We respect your privacy and are committed to protecting your personal data. This privacy policy will inform you about how we look after your personal data when you visit our website and tell you about your privacy rights and how the law protects you.
                 </p>
               </section>
 
@@ -43,9 +43,9 @@ const Privacy = () => {
                 <p className="text-gray-700 leading-relaxed">
                   We may collect, use, store and transfer different kinds of personal data about you which we have grouped together as follows:
                 </p>
-                <div className="bg-green-50 p-6 rounded-xl space-y-2">
+                <div className="bg-pink-50 p-6 rounded-xl space-y-2">
                   <p className="text-gray-700"><span className="font-semibold">Identity Data:</span> Your name and email address.</p>
-                  <p className="text-gray-700"><span className="font-semibold">Quiz Data:</span> Your responses to our hair care quiz questions.</p>
+                  <p className="text-gray-700"><span className="font-semibold">Quiz Data:</span> Your responses to our nail care quiz questions.</p>
                   <p className="text-gray-700"><span className="font-semibold">Technical Data:</span> IP address, browser type, and device information.</p>
                   <p className="text-gray-700"><span className="font-semibold">Usage Data:</span> Information about how you use our website and services.</p>
                 </div>
@@ -57,7 +57,7 @@ const Privacy = () => {
                   We will only use your personal data when the law allows us to. Most commonly, we will use your personal data in the following circumstances:
                 </p>
                 <div className="space-y-3 ml-6">
-                  <p className="text-gray-700">• To provide you with personalized hair care recommendations</p>
+                  <p className="text-gray-700">• To provide you with personalized nail care recommendations</p>
                   <p className="text-gray-700">• To send you your customized routine via email</p>
                   <p className="text-gray-700">• To improve our services and user experience</p>
                   <p className="text-gray-700">• To send you marketing communications (with your consent)</p>
