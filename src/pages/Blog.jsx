@@ -8,6 +8,17 @@ import { Link } from 'react-router-dom';
 const blogPosts = [
   {
     id: 1,
+    title: 'The Science of Nail Color Matching: Finding Your Perfect Shade for Every Skin Tone',
+    excerpt: 'Unlock the secrets of nail color matching. This 2,400+ word expert guide explores color theory, skin undertones, and shade recommendations for every complexion.',
+    date: '2026-01-07',
+    readTime: '22 min read',
+    category: 'Color Theory',
+    slug: '/blog/nail-color-matching-guide',
+    image: 'https://images.unsplash.com/photo-1519014816548-bf5fe059798b',
+    wordCount: '2,400+'
+  },
+  {
+    id: 2,
     title: 'The Ultimate Guide to Seasonal Nail Care: Protecting Your Manicure Year-Round',
     excerpt: 'Discover how to adapt your nail care routine for every season. Expert tips for protecting nails in winter, spring, summer, and fall for long-lasting health and beauty.',
     date: '2026-01-07',
@@ -16,17 +27,6 @@ const blogPosts = [
     slug: '/blog/seasonal-nail-care-guide',
     image: 'https://images.unsplash.com/photo-1632345031435-8727f6897d53',
     wordCount: '1,800+'
-  },
-  {
-    id: 2,
-    title: 'Understanding Nail Health: The Complete Guide to Stronger, Healthier Nails',
-    excerpt: 'Master nail health with our comprehensive guide. Learn about nail anatomy, common problems, care routines, nutrition tips, and expert advice for achieving naturally strong and beautiful nails.',
-    date: '2025-01-05',
-    readTime: '18 min read',
-    category: 'Nail Science',
-    slug: '/blog/nail-health-guide',
-    image: 'https://images.unsplash.com/photo-1604654894610-df63bc536371',
-    wordCount: '2,800+'
   },
   {
     id: 3,
