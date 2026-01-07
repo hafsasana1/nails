@@ -21,7 +21,7 @@ const EmailCapture = ({ onSubmit }) => {
     }
 
     // Save email to localStorage
-    localStorage.setItem('hairgen_user_email', email);
+    localStorage.setItem('nailquiz_user_email', email);
     
     onSubmit(email);
   };
@@ -33,14 +33,14 @@ const EmailCapture = ({ onSubmit }) => {
       className="bg-white rounded-2xl shadow-xl p-8 space-y-6"
     >
       <div className="text-center space-y-4">
-        <div className="w-16 h-16 bg-gradient-to-r from-green-500 to-yellow-400 rounded-full flex items-center justify-center mx-auto">
+        <div className="w-16 h-16 bg-gradient-to-r from-pink-500 to-purple-400 rounded-full flex items-center justify-center mx-auto">
           <Mail className="w-8 h-8 text-white" />
         </div>
         <h2 className="text-2xl md:text-3xl font-bold text-gray-900">
           Almost There! 🎉
         </h2>
         <p className="text-gray-600">
-          Enter your email to receive your personalized hair care routine and future updates.
+          Enter your email to receive your personalized nail care routine and future updates.
         </p>
       </div>
 
@@ -51,21 +51,21 @@ const EmailCapture = ({ onSubmit }) => {
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             placeholder="your.email@example.com"
-            className="w-full px-6 py-4 border-2 border-gray-200 rounded-xl focus:border-green-500 focus:outline-none text-lg transition-colors"
+            className="w-full px-6 py-4 border-2 border-gray-200 rounded-xl focus:border-pink-500 focus:outline-none text-lg transition-colors"
           />
         </div>
 
         <Button
           type="submit"
           size="lg"
-          className="w-full bg-gradient-to-r from-green-500 to-yellow-400 hover:from-green-600 hover:to-yellow-500 text-white font-semibold text-lg py-6"
+          className="w-full bg-gradient-to-r from-pink-500 to-purple-400 hover:from-pink-600 hover:to-purple-500 text-white font-semibold text-lg py-6"
         >
-          Get My Hair Routine
+          Get My Nail Routine
           <ArrowRight className="ml-2 w-5 h-5" />
         </Button>
 
         <p className="text-xs text-gray-500 text-center">
-          We respect your privacy. Your email will only be used to send your routine and occasional hair care tips.
+          We respect your privacy. Your email will only be used to send your routine and occasional nail care tips.
         </p>
       </form>
     </motion.div>
