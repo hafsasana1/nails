@@ -30,7 +30,7 @@ const Contact = () => {
     {
       icon: Mail,
       title: 'Email Us',
-      details: 'support@hairroutinegen.com',
+      details: 'support@nailsquiz.com',
       description: 'We respond within 24 hours'
     },
     {
@@ -50,17 +50,17 @@ const Contact = () => {
   const schemaMarkup = {
     "@context": "https://schema.org",
     "@type": "ContactPage",
-    "name": "Contact Hair Routine Generator",
-    "description": "Get in touch with Hair Routine Generator for hair care advice, support, or general inquiries.",
-    "url": "https://hairroutinegen.com/contact",
+    "name": "Contact Nails Quiz",
+    "description": "Get in touch with Nails Quiz for nail style advice, support, or general inquiries.",
+    "url": "https://nailsquiz.com/contact",
     "mainEntity": {
       "@type": "Organization",
-      "name": "Hair Routine Generator",
-      "email": "support@hairroutinegen.com",
+      "name": "Nails Quiz",
+      "email": "support@nailsquiz.com",
       "contactPoint": {
         "@type": "ContactPoint",
         "contactType": "customer support",
-        "email": "support@hairroutinegen.com",
+        "email": "support@nailsquiz.com",
         "availableLanguage": "English",
         "hoursAvailable": {
           "@type": "OpeningHoursSpecification",
@@ -75,38 +75,38 @@ const Contact = () => {
   return (
     <>
       <Helmet>
-        <title>Contact Us - Hair Routine Generator | Hair Care Support & Inquiries</title>
-        <meta name="description" content="Contact Hair Routine Generator for personalized hair care advice, product recommendations, or general support. Our expert team is here to help you achieve your hair goals." />
+        <title>Contact Us - Nails Quiz | Nail Style Support & Inquiries</title>
+        <meta name="description" content="Contact Nails Quiz for personalized nail style advice, color recommendations, or general support. Our expert team is here to help you achieve your perfect manicure." />
                 <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://hairroutinegen.com/contact" />
+        <link rel="canonical" href="https://nailsquiz.com/contact" />
         
-        <meta property="og:title" content="Contact Us - Hair Routine Generator" />
-        <meta property="og:description" content="Get in touch with our hair care experts for personalized advice and support." />
+        <meta property="og:title" content="Contact Us - Nails Quiz" />
+        <meta property="og:description" content="Get in touch with our nail style experts for personalized advice and support." />
         <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://hairroutinegen.com/contact" />
+        <meta property="og:url" content="https://nailsquiz.com/contact" />
         
         <script type="application/ld+json">{JSON.stringify(schemaMarkup)}</script>
       </Helmet>
 
       <div className="min-h-screen bg-white">
-        <section className="relative overflow-hidden bg-gradient-to-br from-green-50 via-yellow-50 to-white py-10">
+        <section className="relative overflow-hidden bg-gradient-to-br from-pink-50 via-purple-50 to-white py-10">
           <div className="container mx-auto px-4 max-w-5xl">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               className="text-center space-y-4"
             >
-              <div className="w-10 h-10 bg-gradient-to-r from-green-500 to-yellow-400 rounded-full flex items-center justify-center mx-auto">
+              <div className="w-10 h-10 bg-gradient-to-r from-pink-500 to-purple-400 rounded-full flex items-center justify-center mx-auto">
                 <Mail className="w-4 h-4 text-white" />
               </div>
               <h1 className="text-xl md:text-2xl font-bold text-gray-900">
                 Get in{' '}
-                <span className="bg-gradient-to-r from-green-500 to-yellow-400 bg-clip-text text-transparent">
+                <span className="bg-gradient-to-r from-pink-500 to-purple-400 bg-clip-text text-transparent">
                   Touch
                 </span>
               </h1>
               <p className="text-sm text-gray-600 max-w-xl mx-auto">
-                Have questions about your hair care routine? Need personalized advice? Our expert team is here to help.
+                Have questions about your nail style? Need personalized advice for your next manicure? Our expert team is here to help.
               </p>
             </motion.div>
           </div>
@@ -122,13 +122,13 @@ const Contact = () => {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ delay: index * 0.1 }}
-                  className="bg-gradient-to-br from-green-50 to-yellow-50 rounded-xl p-5 text-center space-y-3 hover:shadow-lg transition-shadow"
+                  className="bg-gradient-to-br from-pink-50 to-purple-50 rounded-xl p-5 text-center space-y-3 hover:shadow-lg transition-shadow"
                 >
-                  <div className="w-10 h-10 bg-gradient-to-r from-green-500 to-yellow-400 rounded-lg flex items-center justify-center mx-auto">
+                  <div className="w-10 h-10 bg-gradient-to-r from-pink-500 to-purple-400 rounded-lg flex items-center justify-center mx-auto">
                     <info.icon className="w-5 h-5 text-white" />
                   </div>
                   <h3 className="text-base font-bold text-gray-900">{info.title}</h3>
-                  <p className="text-green-600 font-semibold text-sm">{info.details}</p>
+                  <p className="text-pink-600 font-semibold text-sm">{info.details}</p>
                   <p className="text-gray-600 text-xs">{info.description}</p>
                 </motion.div>
               ))}
@@ -152,16 +152,16 @@ const Contact = () => {
                   <motion.div
                     initial={{ opacity: 0, scale: 0.9 }}
                     animate={{ opacity: 1, scale: 1 }}
-                    className="bg-green-50 border border-green-200 rounded-xl p-5 text-center space-y-3"
+                    className="bg-pink-50 border border-pink-200 rounded-xl p-5 text-center space-y-3"
                   >
-                    <CheckCircle className="w-12 h-12 text-green-500 mx-auto" />
+                    <CheckCircle className="w-12 h-12 text-pink-500 mx-auto" />
                     <h3 className="text-lg font-bold text-gray-900">Message Sent!</h3>
                     <p className="text-gray-600">
                       Thank you for reaching out. Our team will review your message and respond within 24 hours.
                     </p>
                     <Button
                       onClick={() => setIsSubmitted(false)}
-                      className="bg-gradient-to-r from-green-500 to-yellow-400 text-white"
+                      className="bg-gradient-to-r from-pink-500 to-purple-400 text-white"
                     >
                       Send Another Message
                     </Button>
@@ -180,7 +180,7 @@ const Contact = () => {
                           value={formData.name}
                           onChange={handleChange}
                           required
-                          className="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-green-500 focus:border-transparent transition-all"
+                          className="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-pink-500 focus:border-transparent transition-all"
                           placeholder="John Doe"
                         />
                       </div>
@@ -195,7 +195,7 @@ const Contact = () => {
                           value={formData.email}
                           onChange={handleChange}
                           required
-                          className="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-green-500 focus:border-transparent transition-all"
+                          className="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-pink-500 focus:border-transparent transition-all"
                           placeholder="john@example.com"
                         />
                       </div>
@@ -211,12 +211,12 @@ const Contact = () => {
                         value={formData.subject}
                         onChange={handleChange}
                         required
-                        className="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-green-500 focus:border-transparent transition-all"
+                        className="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-pink-500 focus:border-transparent transition-all"
                       >
                         <option value="">Select a topic</option>
-                        <option value="hair-advice">Hair Care Advice</option>
-                        <option value="product-recommendations">Product Recommendations</option>
-                        <option value="routine-help">Routine Help</option>
+                        <option value="nail-advice">Nail Style Advice</option>
+                        <option value="color-matching">Color Matching</option>
+                        <option value="routine-help">Nail Care Routine</option>
                         <option value="technical-support">Technical Support</option>
                         <option value="partnership">Partnership Inquiry</option>
                         <option value="other">Other</option>
@@ -234,15 +234,15 @@ const Contact = () => {
                         onChange={handleChange}
                         required
                         rows={6}
-                        className="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-green-500 focus:border-transparent transition-all resize-none"
-                        placeholder="Tell us about your hair care concerns or questions..."
+                        className="w-full px-4 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-pink-500 focus:border-transparent transition-all resize-none"
+                        placeholder="Tell us about your nail style concerns or questions..."
                       />
                     </div>
 
                     <Button
                       type="submit"
                       size="lg"
-                      className="w-full bg-gradient-to-r from-green-500 to-yellow-400 text-white hover:opacity-90 py-6"
+                      className="w-full bg-gradient-to-r from-pink-500 to-purple-400 text-white hover:opacity-90 py-6"
                     >
                       <Send className="w-5 h-5 mr-2" />
                       Send Message
@@ -267,13 +267,13 @@ const Contact = () => {
                     </div>
                     
                     <div className="border-b border-gray-200 pb-4">
-                      <h4 className="font-semibold text-gray-900 mb-2">Can I get personalized hair advice?</h4>
-                      <p className="text-gray-600 text-sm">Absolutely! We offer personalized recommendations based on your hair type and concerns. Try our free quiz first for instant results.</p>
+                      <h4 className="font-semibold text-gray-900 mb-2">Can I get personalized nail advice?</h4>
+                      <p className="text-gray-600 text-sm">Absolutely! We offer personalized recommendations based on your unique features. Try our free quiz first for instant results.</p>
                     </div>
                     
                     <div className="border-b border-gray-200 pb-4">
                       <h4 className="font-semibold text-gray-900 mb-2">Do you offer partnership opportunities?</h4>
-                      <p className="text-gray-600 text-sm">Yes, we welcome collaborations with brands and professionals. Select "Partnership Inquiry" in the form above.</p>
+                      <p className="text-gray-600 text-sm">Yes, we welcome collaborations with brands and artists. Select "Partnership Inquiry" in the form above.</p>
                     </div>
                     
                     <div>
@@ -283,13 +283,13 @@ const Contact = () => {
                   </div>
                 </div>
 
-                <div className="bg-gradient-to-r from-green-500 to-yellow-400 rounded-xl p-5 text-white">
-                  <h3 className="text-lg font-bold mb-3">Quick Hair Assessment</h3>
+                <div className="bg-gradient-to-r from-pink-500 to-purple-400 rounded-xl p-5 text-white">
+                  <h3 className="text-lg font-bold mb-3">Quick Style Assessment</h3>
                   <p className="mb-4 opacity-90 text-sm">
-                    Want instant, personalized hair care recommendations? Take our free quiz.
+                    Want instant, personalized nail style recommendations? Take our free quiz.
                   </p>
                   <a href="/quiz">
-                    <Button className="bg-white text-green-600 hover:bg-gray-100 w-full">
+                    <Button className="bg-white text-pink-600 hover:bg-gray-100 w-full">
                       Take the Free Quiz
                     </Button>
                   </a>
