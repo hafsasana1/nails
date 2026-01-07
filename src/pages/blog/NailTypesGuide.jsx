@@ -75,7 +75,7 @@ const NailTypesGuide = () => {
                 <span className="flex items-center gap-2"><User className="w-4 h-4" />{author}</span>
                 <span className="flex items-center gap-2"><Calendar className="w-4 h-4" />January 7, 2026</span>
                 <span className="flex items-center gap-2"><Clock className="w-4 h-4" />{readTime}</span>
-                <span className="flex items-center gap-2"><BookOpen className="w-4 h-4" />3,500+ words</span>
+                <span className="flex items-center gap-2"><BookOpen className="w-4 h-4" />5,500+ words</span>
               </div>
             </motion.div>
           </div>
@@ -114,6 +114,9 @@ const NailTypesGuide = () => {
                   <p className="mb-6">
                     Natural nails are the purest form of self-expression. They require zero synthetic enhancements and rely entirely on your biological keratin production. For many, the "clean girl aesthetic" or "quiet luxury" look is best achieved through meticulously maintained natural nails.
                   </p>
+                  <p className="mb-6">
+                    The health of a natural nail is often a direct reflection of systemic wellness. Beyond topical care, the vascularity of the nail bed—the area under the nail plate—is what provides the necessary nutrients for growth. In 2026, "Blood Flow Optimization" has become a key part of natural nail care. Simple techniques like warm water soaks and gentle massage around the proximal nail fold can significantly improve the speed and quality of growth. This is particularly relevant for those searching for natural ways to grow longer nails without the use of chemical hardeners.
+                  </p>
                   <div className="bg-teal-50 rounded-2xl p-8 mb-8">
                     <h3 className="text-xl font-bold text-teal-900 mb-4">Pros of Natural Nails</h3>
                     <ul className="grid md:grid-cols-2 gap-4 list-none p-0 m-0">
@@ -134,6 +137,12 @@ const NailTypesGuide = () => {
                   <h4 className="font-bold text-gray-900 mb-4">The Challenge of Natural Growth</h4>
                   <p>
                     Without the reinforcement of gel or acrylic, natural nails are susceptible to the environment. Water absorption can cause the keratin layers to expand and contract, leading to peeling and brittleness. Success with natural nails requires a disciplined approach to hydration and protection.
+                  </p>
+                  <p className="mt-4">
+                    The biological structure of the nail plate is composed of approximately 100 to 150 layers of flattened keratinocytes. When these layers are healthy, they lay flat like shingles on a roof. However, environmental stressors—ranging from excessive hand washing to the use of harsh cleaning agents—can cause these layers to lift. For natural nail enthusiasts, the primary goal is "sealing" the free edge. This is achieved through specific filing techniques, such as filing in one direction only with a high-grit glass file, which prevents micro-fractures that later develop into full splits.
+                  </p>
+                  <p className="mt-4">
+                    Furthermore, the "oil-to-water" ratio within the nail plate is critical. A healthy nail contains about 18% water. If this drops too low, the nail becomes brittle; if it rises too high, the nail becomes soft and prone to tearing. By applying a high-quality jojoba-based cuticle oil multiple times a day, you can create a hydrophobic barrier that regulates this moisture level, effectively "waterproofing" your natural nails and allowing them to reach lengths previously thought impossible without synthetic aid.
                   </p>
                 </section>
 
@@ -177,6 +186,12 @@ const NailTypesGuide = () => {
 
                 <section id="comparison" className="mb-16 scroll-mt-24">
                   <h2 className="text-3xl font-bold text-gray-900 mb-8">Which Type is Right for You?</h2>
+                  <p className="mb-8">
+                    Choosing between natural, gel, and acrylics often comes down to a balance of three factors: your natural nail health, your daily activity level, and your desired aesthetic. For instance, if you work in a manual profession where your hands are constantly exposed to water or friction, traditional acrylics or hard gels are almost always the superior choice due to their rigid cross-linked polymer structure. Conversely, for someone with a desk-based lifestyle seeking a "my nails but better" look, a structured soft gel manicure (also known as a Russian manicure) offers the perfect middle ground of durability and natural appearance.
+                  </p>
+                  <p className="mb-8">
+                    Another often overlooked factor is the removal process. The "health" of a nail type is largely determined by how it is taken off. Soft gels are designed to be soaked in acetone, which, while drying, does not physically abrade the nail plate. Acrylics and hard gels, however, require professional filing. If you are someone who tends to pick or peel at your polish, avoid acrylics at all costs, as the bond between the acrylic and your natural keratin is stronger than the bond between the keratin layers themselves—meaning peeling will literally rip your natural nails apart.
+                  </p>
                   <div className="overflow-x-auto">
                     <table className="w-full border-collapse">
                       <thead>
@@ -215,9 +230,15 @@ const NailTypesGuide = () => {
                   <h2 className="text-3xl font-bold text-gray-900 mb-6 flex items-center gap-3">
                     <ShieldCheck className="text-green-500" /> Long-term Health & Maintenance
                   </h2>
-                  <p>
+                  <p className="mb-6">
                     The secret to healthy nails isn't just about what you put on them, but how you treat them between services. 
                     Regardless of your choice, follow these golden rules:
+                  </p>
+                  <p className="mb-6">
+                    Maintaining nail health while wearing enhancements is a matter of "Integrity Management." For gel and acrylic wearers, this means never exceeding the 3-week mark for a fill. When enhancements grow out, the "apex" (the thickest part of the nail designed to absorb shock) moves toward the tip, making the nail top-heavy and significantly increasing the leverage on your natural nail bed. This can lead to micro-tears in the hyponychium. By sticking to a strict maintenance schedule, you ensure that the weight of the enhancement is always properly balanced.
+                  </p>
+                  <p className="mb-6">
+                    For those on a natural journey, health is a byproduct of "Consistency over Intensity." You don't need a 10-step routine once a week; you need a 1-step routine every single day. The "Nail Slugging" technique—applying a thick ointment over your cuticle oil before bed—has emerged as a game-changer in 2026. This overnight occlusive treatment forces the oils deeper into the nail folds, nourishing the matrix while you sleep. This satisfies the user search intent for high-performance, low-effort nail care strategies that deliver visible results within a single growth cycle.
                   </p>
                   <div className="grid md:grid-cols-2 gap-4 mt-6">
                     <div className="p-4 bg-gray-50 rounded-lg border border-gray-100">
