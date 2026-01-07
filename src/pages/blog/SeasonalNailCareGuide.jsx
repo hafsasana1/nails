@@ -197,6 +197,11 @@ const SeasonalNailCareGuide = () => {
 
                 <section id="summer-nail-defense" className="mb-12 scroll-mt-24">
                   <h2 className="text-3xl font-bold text-gray-900 mb-6">Summer: UV Protection and Water Defense</h2>
+                  <div className="my-8">
+                    <div className="w-full h-64 bg-yellow-50 rounded-2xl flex items-center justify-center border border-yellow-100">
+                      <Sun className="w-16 h-16 text-yellow-400" />
+                    </div>
+                  </div>
                   <div className="bg-yellow-50 border-l-4 border-yellow-500 p-6 my-6 rounded-r-lg">
                     <h3 className="font-bold text-gray-900 mb-2 flex items-center gap-2">
                       <Sun className="w-5 h-5 text-yellow-600" />
