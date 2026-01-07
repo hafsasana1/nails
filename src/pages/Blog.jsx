@@ -7,6 +7,17 @@ import { Link } from 'react-router-dom';
 
 const blogPosts = [
   {
+    id: 15,
+    title: 'The Ultimate Nail Shape Chart: Finding Your Perfect Manicure Style',
+    excerpt: 'Discover the definitive nail shape chart. Learn about almond, square, coffin, stiletto, and oval shapes to find which style best suits your finger anatomy and lifestyle.',
+    date: '2026-01-07',
+    readTime: '30 min read',
+    category: 'Style Guide',
+    slug: '/blog/nail-shape-chart',
+    image: '/images/blog/nail-shape-chart-1.jpg',
+    wordCount: '2,500+'
+  },
+  {
     id: 14,
     title: 'What are Pink and White Nails? The Ultimate Guide to the Perfect French Manicure',
     excerpt: 'Discover everything you need to know about pink and white nails. Learn about the application process, costs, maintenance, and why this "permanent French manicure" is a timeless favorite.',
