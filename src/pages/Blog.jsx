@@ -7,6 +7,17 @@ import { Link } from 'react-router-dom';
 
 const blogPosts = [
   {
+    id: 16,
+    title: 'How to Shape Almond Nails: The Definitive Step-by-Step Guide',
+    excerpt: 'Master the art of shaping almond nails at home with our professional tutorial. Learn filing techniques, essential tools, and maintenance tips for the most elegant manicure.',
+    date: '2026-01-07',
+    readTime: '25 min read',
+    category: 'Tutorial',
+    slug: '/blog/how-to-shape-almond-nails',
+    image: '/images/blog/almond-shaping-1.png',
+    wordCount: '2,000+'
+  },
+  {
     id: 15,
     title: 'The Ultimate Nail Shape Chart: Finding Your Perfect Manicure Style',
     excerpt: 'Discover the definitive nail shape chart. Learn about almond, square, coffin, stiletto, and oval shapes to find which style best suits your finger anatomy and lifestyle.',
