@@ -7,6 +7,17 @@ import { Link } from 'react-router-dom';
 
 const blogPosts = [
   {
+    id: 14,
+    title: 'What are Pink and White Nails? The Ultimate Guide to the Perfect French Manicure',
+    excerpt: 'Discover everything you need to know about pink and white nails. Learn about the application process, costs, maintenance, and why this "permanent French manicure" is a timeless favorite.',
+    date: '2026-01-07',
+    readTime: '28 min read',
+    category: 'Nail Basics',
+    slug: '/blog/what-are-pink-and-white-nails',
+    image: '/images/blog/pink-white-nails-1.jpg',
+    wordCount: '2,000+'
+  },
+  {
     id: 11,
     title: 'Solar Pink and White Nails: The Ultimate Guide to the Permanent French Manicure',
     excerpt: 'Discover why Solar nails are the premium choice for durability and style. Learn the application process, maintenance tips, and why they outperform traditional acrylics.',
