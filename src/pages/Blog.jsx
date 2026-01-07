@@ -7,6 +7,17 @@ import { Link } from 'react-router-dom';
 
 const blogPosts = [
   {
+    id: 17,
+    title: 'Summer French Tip Nail Designs: The Ultimate 2026 Trend Guide',
+    excerpt: 'Discover 50+ stunning summer french tip nail designs for 2026. From neon electric tips to "glazed donut" chrome, master the season\'s hottest trends with our expert guide.',
+    date: '2026-01-07',
+    readTime: '35 min read',
+    category: 'Style Guide',
+    slug: '/blog/summer-french-tip-nail-designs',
+    image: '/images/blog/summer-french-tips-hero.png',
+    wordCount: '2,800+'
+  },
+  {
     id: 16,
     title: 'How to Shape Almond Nails: The Definitive Step-by-Step Guide',
     excerpt: 'Master the art of shaping almond nails at home with our professional tutorial. Learn filing techniques, essential tools, and maintenance tips for the most elegant manicure.',
