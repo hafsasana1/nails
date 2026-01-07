@@ -103,6 +103,12 @@ const WeakNailsGuide = () => {
                   <p className="mb-6">
                     Internally, iron deficiency (anemia) and thyroid dysfunction are leading systemic causes of thin, brittle nails. In 2026, we're also seeing an increase in "Digital Fatigue" of the nails—micro-trauma caused by constant typing on haptic screens and keyboards, which creates repetitive stress at the free edge. Furthermore, the "acetone cycle"—where users repeatedly strip their nails of natural oils to change colors—creates a state of chronic dehydration that no amount of topical cream can fix without a dedicated "reset" period. Identifying these specific triggers is crucial for tailoring your 90-day recovery protocol.
                   </p>
+                  <p className="mb-6">
+                    Another often-ignored factor is "Horizontal Ridging" (Beau's lines), which can indicate a temporary pause in nail growth due to severe illness or high-intensity stress. When the body undergoes a significant physiological shock, it diverts nutrients away from non-essential functions like nail growth. Understanding the timeline of these lines (since nails grow about 3mm per month) can help you correlate nail health with your overall medical history, providing a more holistic view of your recovery journey.
+                  </p>
+                  <p className="mb-6">
+                    Furthermore, "Psoriatic Nail Changes" can often be mistaken for simple weakness or fungal infections. These include "pitting" (tiny dents on the nail surface) and "oil spots" (discoloration under the plate). If your nail weakness is accompanied by these specific symptoms, it may indicate an inflammatory condition that requires dermatological intervention alongside topical care. This technical distinction is vital for users searching for answers to persistent, non-responsive nail issues.
+                  </p>
                 </section>
 
                 <section id="recovery" className="mb-16 scroll-mt-24">
@@ -117,6 +123,12 @@ const WeakNailsGuide = () => {
                   </p>
                   <p className="mb-6">
                     Environmental protection is equally vital during these 90 days. We recommend the "Double Moisture" method: applying a penetrating oil followed by an occlusive cream. The oil (ideally containing jojoba or squalane) enters the nail plate to increase flexibility, while the cream (containing petrolatum or dimethicone) locks that moisture in and creates a physical shield against household chemicals and water. This "internal hydration + external shield" approach is the gold standard for repairing damage caused by improper gel removal or long-term acrylic wear.
+                  </p>
+                  <p className="mb-6">
+                    During the middle phase (Days 31-60), the focus shifts to "Structural Support." This is when you should introduce high-quality keratin treatments that bond to the existing plate. Unlike standard polishes, these treatments act as a biological adhesive, holding together peeling layers and preventing further splitting. This satisfies the search intent for "immediate fixes" while you wait for your natural growth to reach the free edge. Consistency is your greatest ally; missing even one day of the protocol can reset the recovery of the most fragile layers.
+                  </p>
+                  <p className="mb-6">
+                    In the final 30 days, we focus on "Maintenance and Transition." By now, approximately 9mm of new, healthy nail has grown. This new growth is the foundation for your future manicures. We advise a "Low-Impact Manicure" during this phase—using only air-drying polishes or highly breathable gels—to ensure the new plate remains undisturbed as it fully hardens. This transition phase is critical for preventing the "relapse" of weakness that often occurs when users return to aggressive enhancement techniques too soon.
                   </p>
                   <div className="space-y-4">
                     <div className="flex gap-4 p-4 bg-orange-50 rounded-lg border border-orange-100">
