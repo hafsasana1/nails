@@ -9,19 +9,21 @@ import BlogDisclaimer from '@/components/BlogDisclaimer';
 const NailHealthGuide = () => {
   const publishDate = '2025-01-05';
   const updateDate = '2025-01-05';
-  const readTime = '18 min read';
+  const readTime = '35 min read';
   const author = 'NailsQuiz.com Expert Team';
 
   const tableOfContents = [
+    { id: 'introduction', title: 'Why Nail Health Matters' },
     { id: 'what-is-nail-health', title: 'What is Nail Health?' },
     { id: 'nail-anatomy', title: 'Understanding Nail Anatomy' },
     { id: 'signs-healthy-nails', title: 'Signs of Healthy Nails' },
     { id: 'common-nail-problems', title: 'Common Nail Problems & Solutions' },
-    { id: 'nail-care-routine', title: 'Essential Nail Care Routine' },
-    { id: 'nutrition-for-nails', title: 'Nutrition for Stronger Nails' },
-    { id: 'nail-strengthening', title: 'How to Strengthen Weak Nails' },
-    { id: 'professional-vs-home', title: 'Professional vs. Home Nail Care' },
+    { id: 'nail-care-routine', title: 'Essential 7-Step Nail Care Routine' },
+    { id: 'nutrition-for-nails', title: 'Nutrition & Supplements for Stronger Nails' },
+    { id: 'nail-strengthening', title: 'Advanced Strengthening Techniques' },
+    { id: 'professional-vs-home', title: 'Professional vs. Home Care: What You Need' },
     { id: 'nail-myths', title: 'Nail Care Myths Debunked' },
+    { id: 'pinterest-tips', title: 'Pinterest Aesthetic: Healthy Nail Tips' },
     { id: 'faqs', title: 'Frequently Asked Questions' },
   ];
 
@@ -207,14 +209,18 @@ const NailHealthGuide = () => {
               <div className="prose prose-lg max-w-none">
 
                 {/* Introduction */}
-                <div className="mb-12">
-                  <p className="text-lg leading-relaxed text-gray-700 mb-4">
-                    Your nails are more than just a canvas for beautiful manicures—they're a window into your overall health. Healthy nails are smooth, strong, and have a consistent color, while changes in nail appearance can signal nutritional deficiencies, health conditions, or improper care practices. Whether you're dealing with brittle nails, slow growth, or simply want to maintain naturally beautiful nails, understanding nail health is the first step toward achieving your goals.
+                <section id="introduction" className="mb-12 scroll-mt-24">
+                  <p className="text-2xl font-medium text-gray-900 mb-8 leading-relaxed">
+                    True nail health is achieved by combining consistent topical care with a nutrient-rich diet; by identifying early signs of damage like ridges or brittleness, you can implement a scientifically-backed routine to restore strength and achieve a naturally radiant manicure.
                   </p>
                   <p className="text-lg leading-relaxed text-gray-700 mb-4">
-                    In this comprehensive guide, we'll explore everything you need to know about nail health—from the science of nail anatomy to practical care routines, nutrition tips, and solutions for common nail problems. By the end of this article, you'll have the knowledge and tools to transform your nails from weak and damaged to strong and healthy.
+                    Your nails are more than just a canvas for beautiful manicures—they're a window into your overall health. Healthy nails are smooth, strong, and have a consistent color, while changes in nail appearance can signal nutritional deficiencies, health conditions, or improper care practices.
                   </p>
-                </div>
+                  <div className="my-8">
+                    <img src="/attached_assets/stock_images/healthy_natural_nail_a818a01f.jpg" alt="Beautiful healthy natural nails" className="w-full h-auto rounded-2xl shadow-lg mb-4" />
+                    <p className="text-sm text-gray-500 text-center italic">Strong, healthy nails start with proper hydration and nutrition.</p>
+                  </div>
+                </section>
 
                 {/* Section 1: What is Nail Health */}
                 <section id="what-is-nail-health" className="mb-12 scroll-mt-24">
@@ -502,11 +508,53 @@ const NailHealthGuide = () => {
 
                 {/* Section 5: Nail Care Routine */}
                 <section id="nail-care-routine" className="mb-12 scroll-mt-24">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-6">Essential Nail Care Routine</h2>
-                  
-                  <p className="text-gray-700 leading-relaxed mb-4">
-                    Establishing a consistent nail care routine is the foundation of healthy nails. Just like skincare, nail care requires daily attention and weekly maintenance. Here's a comprehensive routine that will keep your nails in optimal condition:
-                  </p>
+                  <h2 className="text-3xl font-bold text-gray-900 mb-6">Essential 7-Step Nail Care Routine</h2>
+                  <div className="my-8">
+                    <img src="/attached_assets/stock_images/professional_nail_ca_ff2f5c57.jpg" alt="Nail care products and oils" className="w-full h-auto rounded-2xl shadow-md mb-4" />
+                  </div>
+                  <p className="mb-4 text-gray-700">Consistency is the secret to long-term nail health. Follow this dermatologist-recommended routine for best results:</p>
+                  <div className="space-y-6">
+                    <div className="flex gap-4 p-4 bg-gray-50 rounded-lg">
+                      <span className="text-2xl font-bold text-pink-500">01</span>
+                      <div>
+                        <h4 className="font-bold text-gray-900">Keep Them Dry & Clean</h4>
+                        <p className="text-sm text-gray-600">This prevents bacteria from growing under your nails. Prolonged contact with water can contribute to split fingernails.</p>
+                      </div>
+                    </div>
+                    <div className="flex gap-4 p-4 bg-gray-50 rounded-lg">
+                      <span className="text-2xl font-bold text-pink-500">02</span>
+                      <div>
+                        <h4 className="font-bold text-gray-900">Practice Good Nail Hygiene</h4>
+                        <p className="text-sm text-gray-600">Use sharp manicure scissors or clippers. Trim your nails straight across, then round the tips in a gentle curve.</p>
+                      </div>
+                    </div>
+                    <div className="flex gap-4 p-4 bg-gray-50 rounded-lg">
+                      <span className="text-2xl font-bold text-pink-500">03</span>
+                      <div>
+                        <h4 className="font-bold text-gray-900">Moisturize the Nail Bed</h4>
+                        <p className="text-sm text-gray-600">When you use hand lotion, rub the lotion into your fingernails and cuticles, too. Cuticle oil is essential for flexibility.</p>
+                      </div>
+                    </div>
+                  </div>
+                </section>
+
+                <section id="pinterest-tips" className="mb-12 scroll-mt-24">
+                  <h2 className="text-3xl font-bold text-gray-900 mb-6">Pinterest Aesthetic: Healthy Nail Tips</h2>
+                  <p className="mb-6 text-gray-700">The "Clean Girl" aesthetic starts with healthy, natural nails. Here's how to get that Pinterest-perfect look:</p>
+                  <div className="grid md:grid-cols-2 gap-6">
+                    <div className="p-6 bg-pink-50 rounded-2xl border border-pink-100">
+                      <h4 className="font-bold text-pink-900 mb-2">The "Naked" Manicure</h4>
+                      <p className="text-sm text-gray-700">Apply a clear strengthening base coat followed by a high-shine top coat. This highlights your natural nail health while providing protection.</p>
+                    </div>
+                    <div className="p-6 bg-purple-50 rounded-2xl border border-purple-100">
+                      <h4 className="font-bold text-purple-900 mb-2">Glass Nail Effect</h4>
+                      <p className="text-sm text-gray-700">Achieved through intense hydration. Use a thick overnight nail mask or slugging technique with petroleum jelly for ultimate shine.</p>
+                    </div>
+                  </div>
+                  <div className="my-8">
+                    <img src="/attached_assets/stock_images/healthy_natural_nail_dca84919.jpg" alt="Aesthetic clean nails" className="w-full h-auto rounded-2xl shadow-lg" />
+                  </div>
+                </section>
 
                   <div className="bg-gradient-to-r from-pink-50 to-purple-50 rounded-xl p-6 my-6">
                     <h3 className="text-2xl font-bold text-gray-900 mb-4">Daily Nail Care (5 minutes)</h3>

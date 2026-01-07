@@ -9,7 +9,7 @@ import BlogDisclaimer from '@/components/BlogDisclaimer';
 const SeasonalNailCareGuide = () => {
   const publishDate = '2026-01-07';
   const updateDate = '2026-01-07';
-  const readTime = '20 min read';
+  const readTime = '30 min read';
   const author = 'NailsQuiz.com Expert Team';
 
   const tableOfContents = [
@@ -20,6 +20,7 @@ const SeasonalNailCareGuide = () => {
     { id: 'autumn-nail-recovery', title: 'Autumn: Repair' },
     { id: 'year-round-fundamentals', title: 'Year-Round Fundamentals' },
     { id: 'professional-tips', title: 'Professional Artist Tips' },
+    { id: 'pinterest-aesthetic', title: 'Pinterest Seasonal Aesthetics' },
     { id: 'faqs', title: 'Frequently Asked Questions' },
   ];
 
@@ -141,6 +142,9 @@ const SeasonalNailCareGuide = () => {
             <div className="lg:col-span-3 order-1 lg:order-2">
               <div className="prose prose-lg max-w-none">
                 <section id="importance-seasonal-care" className="mb-12 scroll-mt-24">
+                  <p className="text-2xl font-medium text-gray-900 mb-8 leading-relaxed">
+                    Effective seasonal nail care requires a dynamic approach to hydration and protection; by adjusting your routine to counter winter's low humidity and summer's intense UV exposure, you can prevent brittle breakage and maintain a resilient, high-shine manicure all year long.
+                  </p>
                   <h2 className="text-3xl font-bold text-gray-900 mb-6">Why Seasonal Nail Care Matters</h2>
                   <p className="text-gray-700 leading-relaxed mb-4">
                     The health of your nails is inextricably linked to the environment around you. Just as your skin reacts to the shifting seasons, your nails—composed primarily of keratin—respond to fluctuations in temperature, humidity, and UV exposure. Understanding these dynamics is the key to maintaining a flawless manicure and avoiding the cycle of damage that often plagues those who follow a static, one-size-fits-all routine.
@@ -152,6 +156,9 @@ const SeasonalNailCareGuide = () => {
 
                 <section id="winter-nail-protection" className="mb-12 scroll-mt-24">
                   <h2 className="text-3xl font-bold text-gray-900 mb-6">Winter: Battling Dryness and Brittleness</h2>
+                  <div className="my-8">
+                    <img src="/attached_assets/stock_images/winter_manicure_aest_5e9e2ff7.jpg" alt="Cozy winter manicure aesthetic" className="w-full h-auto rounded-2xl shadow-lg mb-4" />
+                  </div>
                   <div className="bg-blue-50 border-l-4 border-blue-500 p-6 my-6 rounded-r-lg">
                     <h3 className="font-bold text-gray-900 mb-2 flex items-center gap-2">
                       <CloudSnow className="w-5 h-5 text-blue-600" />
@@ -247,6 +254,25 @@ const SeasonalNailCareGuide = () => {
                   <p className="text-gray-700 leading-relaxed mb-4">
                     Another pro tip: "Oil your nails *before* you shower. The oil acts as a barrier, preventing your nails from absorbing too much water, which we know causes them to expand and potentially crack your polish."
                   </p>
+                </section>
+
+                <section id="pinterest-aesthetic" className="mb-12 scroll-mt-24">
+                  <h2 className="text-3xl font-bold text-gray-900 mb-6">Pinterest Seasonal Aesthetics</h2>
+                  <p className="mb-6">Capture the mood of every season with these trending Pinterest-worthy styles that also prioritize nail health:</p>
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div className="space-y-4">
+                      <img src="/attached_assets/stock_images/winter_manicure_aest_af54f0c6.jpg" alt="Winter nail aesthetic" className="w-full h-64 object-cover rounded-xl shadow-sm" />
+                      <h4 className="font-bold text-gray-900">The "Cozy Cabin" Look</h4>
+                      <p className="text-sm text-gray-600">Deep forest greens and rich Burgundies paired with a matte top coat. This style hides winter staining while looking incredibly sophisticated.</p>
+                    </div>
+                    <div className="space-y-4">
+                      <div className="w-full h-64 bg-yellow-50 rounded-xl flex items-center justify-center border border-yellow-100">
+                        <Sun className="w-12 h-12 text-yellow-400" />
+                      </div>
+                      <h4 className="font-bold text-gray-900">The "Golden Hour" Glow</h4>
+                      <p className="text-sm text-gray-600">Shimmering chrome powders over a peach base. Perfect for catching the summer sun while reflecting harmful UV rays.</p>
+                    </div>
+                  </div>
                 </section>
 
                 <section id="faqs" className="mb-12 scroll-mt-24">
