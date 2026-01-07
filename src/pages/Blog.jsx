@@ -71,128 +71,18 @@ const blogPosts = [
     slug: '/blog/seasonal-nail-care-guide',
     image: 'https://images.unsplash.com/photo-1632345031435-8727f6897d53',
     wordCount: '1,800+'
-  },
-  {
-    id: 13,
-    title: 'Understanding Hair Porosity: A Complete Guide',
-    excerpt: 'Learn how to determine your hair porosity and why it matters for choosing the right products. Discover the float test, care tips for all porosity types, and expert product recommendations.',
-    date: '2025-12-15',
-    readTime: '15 min read',
-    category: 'Hair Science',
-    slug: '/blog/hair-porosity-guide',
-    image: '/images/blog/woman_examining_hair_0a03f537.webp',
-    wordCount: '2,500+'
-  },
-  {
-    id: 2,
-    title: '10 Natural Ingredients for Healthy Hair',
-    excerpt: 'Discover the power of natural ingredients like coconut oil, aloe vera, argan oil, and more. Complete with DIY recipes and science-backed benefits for every hair type.',
-    date: '2025-12-15',
-    readTime: '12 min read',
-    category: 'Natural Care',
-    slug: '/blog/natural-ingredients-for-healthy-hair',
-    image: '/images/blog/natural_hair_care_in_fc40f08f.webp',
-    wordCount: '2,200+'
-  },
-  {
-    id: 3,
-    title: 'How to Protect Your Hair from Heat Damage',
-    excerpt: 'Essential tips and products to keep your hair healthy while using heat styling tools. Learn safe temperatures, proper techniques, and recovery treatments.',
-    date: '2025-12-15',
-    readTime: '14 min read',
-    category: 'Hair Care Tips',
-    slug: '/blog/heat-damage-protection',
-    image: '/images/blog/woman_using_hair_str_d63b3565.webp',
-    wordCount: '2,300+'
-  },
-  {
-    id: 4,
-    title: 'The Ultimate Guide to Hair Types and Textures',
-    excerpt: 'Master the Andre Walker hair typing system with our comprehensive guide. Learn to identify your hair type (1-4), understand texture and density, plus get expert care tips for every hair pattern.',
-    date: '2025-12-15',
-    readTime: '18 min read',
-    category: 'Hair Science',
-    slug: '/blog/hair-types-guide',
-    image: '/images/blog/hair_types_comparison_guide.webp',
-    wordCount: '3,500+'
-  },
-  {
-    id: 5,
-    title: 'Seasonal Hair Care: Complete Guide to Adapting Your Routine',
-    excerpt: 'Master seasonal hair care with our expert guide. Learn to protect your hair from summer sun, winter dryness, humidity, and cold. Science-backed tips for spring, summer, fall, and winter hair routines.',
-    date: '2025-12-15',
-    readTime: '18 min read',
-    category: 'Seasonal Tips',
-    slug: '/blog/seasonal-hair-care',
-    image: '/images/blog/autumn_fall_hair_care.webp',
-    wordCount: '3,200+'
-  },
-  {
-    id: 6,
-    title: 'DIY Hair Masks: 25+ Recipes for Every Hair Type',
-    excerpt: 'Transform your hair with 25+ homemade hair mask recipes using kitchen ingredients. Customized treatments for dry, oily, damaged, color-treated, and curly hair with step-by-step instructions.',
-    date: '2025-12-15',
-    readTime: '22 min read',
-    category: 'DIY Care',
-    slug: '/blog/diy-hair-masks',
-    image: '/images/blog/diy_hair_mask_ingredients.webp',
-    wordCount: '3,800+'
-  },
-  {
-    id: 7,
-    title: 'Complete Guide to Healthy Hair Growth: Science-Backed Tips',
-    excerpt: 'Discover proven methods to accelerate hair growth naturally. Learn about the hair growth cycle, best nutrients, scalp care, and treatments backed by science for faster, thicker, healthier hair.',
-    date: '2025-12-15',
-    readTime: '25 min read',
-    category: 'Hair Science',
-    slug: '/blog/hair-growth-guide',
-    image: '/images/blog/healthy_hair_growth_results.webp',
-    wordCount: '4,500+'
-  },
-  {
-    id: 8,
-    title: 'Hair Oiling Routine for Growth: Complete Before and After Guide',
-    excerpt: 'Discover the proven hair oiling routine that accelerates growth by 2-3x. Learn the best oils, techniques, and see real transformation results from consistent scalp care and nourishment.',
-    date: '2025-12-23',
-    readTime: '20 min read',
-    category: 'Hair Growth',
-    slug: '/blog/hair-oiling-routine',
-    image: '/images/blog/hair_growth_before_and_after_results.webp',
-    wordCount: '3,800+'
-  },
-  {
-    id: 9,
-    title: 'Hair Routine for Shaggy Hair: Styling & Care Guide',
-    excerpt: 'Master shaggy hair styling with expert techniques, product recommendations, and maintenance tips. Learn to style layers for maximum volume and texture every day.',
-    date: '2025-12-23',
-    readTime: '18 min read',
-    category: 'Hair Styling',
-    slug: '/blog/shaggy-hair-routine',
-    image: '/images/blog/shaggy_hair_before_and_after_styling.webp',
-    wordCount: '3,500+'
-  },
-  {
-    id: 10,
-    title: '4C Hair Routine: Complete Moisture, Growth & Definition Guide',
-    excerpt: 'Master the ultimate 4C hair care routine with science-backed moisture management, protective styling, scalp health, and growth techniques for healthy, defined natural hair.',
-    date: '2025-12-24',
-    readTime: '24 min read',
-    category: 'Natural Hair Care',
-    slug: '/blog/4c-hair-routine',
-    image: '/images/blog/woman_with_4c_natural_coily_hair.webp',
-    wordCount: '4,500+'
   }
 ];
 
 const schemaMarkup = {
   "@context": "https://schema.org",
   "@type": "Blog",
-  "name": "Hair Routine Generator Hair Care Blog",
-  "description": "Expert hair care tips, guides, and advice to help you achieve healthy, beautiful hair. Science-backed articles on porosity, natural ingredients, heat protection, and more.",
+  "name": "Nail Care Blog",
+  "description": "Expert nail care tips, guides, and advice to help you achieve healthy, beautiful nails. Science-backed articles on nail health, shapes, and color theory.",
   "url": "https://hairroutinegen.com/blog",
   "publisher": {
     "@type": "Organization",
-    "name": "Hair Routine Generator",
+    "name": "Nails Quiz",
     "logo": {
       "@type": "ImageObject",
       "url": "/logo.png"
@@ -211,20 +101,20 @@ const Blog = () => {
   return (
     <>
       <Helmet>
-        <title>Hair Care Blog: Expert Tips, Guides & Science-Backed Advice | Hair Routine Generator</title>
-        <meta name="description" content="Explore expert hair care articles covering porosity, natural ingredients, heat protection, and personalized routines. Science-backed tips for all hair types. Start your hair transformation today!" />
-        <meta name="keywords" content="hair care blog, hair tips, hair porosity guide, natural hair care, heat damage protection, hair routine, healthy hair tips" />
+        <title>Nail Care Blog: Expert Tips, Guides & Science-Backed Advice</title>
+        <meta name="description" content="Explore expert nail care articles covering nail health, shapes, color matching, and seasonal care. Start your nail transformation today!" />
+        <meta name="keywords" content="nail care blog, nail tips, nail shape guide, nail health, french manicure, nail color matching" />
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
         <link rel="canonical" href="https://hairroutinegen.com/blog" />
         
-        <meta property="og:title" content="Hair Care Blog: Expert Tips & Science-Backed Advice | Hair Routine Generator" />
-        <meta property="og:description" content="Explore expert hair care articles covering porosity, natural ingredients, heat protection, and personalized routines for all hair types." />
+        <meta property="og:title" content="Nail Care Blog: Expert Tips & Science-Backed Advice" />
+        <meta property="og:description" content="Explore expert nail care articles covering nail health, shapes, color matching, and seasonal care for all nail types." />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://hairroutinegen.com/blog" />
         
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Hair Care Blog | Hair Routine Generator" />
-        <meta name="twitter:description" content="Expert hair care tips, guides, and advice for all hair types." />
+        <meta name="twitter:title" content="Nail Care Blog" />
+        <meta name="twitter:description" content="Expert nail care tips, guides, and advice for healthy nails." />
         
         <script type="application/ld+json">{JSON.stringify(schemaMarkup)}</script>
       </Helmet>
@@ -237,16 +127,16 @@ const Blog = () => {
             className="text-center mb-10 space-y-3"
           >
             <h1 className="text-2xl md:text-3xl font-bold text-gray-900">
-              Hair Care <span className="bg-gradient-to-r from-green-500 to-yellow-400 bg-clip-text text-transparent">Blog</span>
+              Nail Care <span className="bg-gradient-to-r from-pink-500 to-purple-400 bg-clip-text text-transparent">Blog</span>
             </h1>
             <p className="text-sm text-gray-600 max-w-2xl mx-auto">
-              Science-backed tips, expert guides, and proven techniques for healthier hair
+              Science-backed tips, expert guides, and proven techniques for healthier nails
             </p>
             <div className="flex flex-wrap justify-center gap-2 pt-2">
-              <span className="px-3 py-1 bg-green-100 text-green-700 rounded-full text-xs font-medium">Hair Science</span>
-              <span className="px-3 py-1 bg-yellow-100 text-yellow-700 rounded-full text-xs font-medium">Natural Care</span>
-              <span className="px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-xs font-medium">DIY Recipes</span>
-              <span className="px-3 py-1 bg-purple-100 text-purple-700 rounded-full text-xs font-medium">Expert Tips</span>
+              <span className="px-3 py-1 bg-pink-100 text-pink-700 rounded-full text-xs font-medium">Nail Science</span>
+              <span className="px-3 py-1 bg-purple-100 text-purple-700 rounded-full text-xs font-medium">Style Guide</span>
+              <span className="px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-xs font-medium">Tutorials</span>
+              <span className="px-3 py-1 bg-indigo-100 text-indigo-700 rounded-full text-xs font-medium">Expert Tips</span>
             </div>
           </motion.div>
 
@@ -387,23 +277,20 @@ const Blog = () => {
           >
             <h2 className="text-2xl font-bold text-gray-900 mb-4">Popular Topics</h2>
             <div className="flex flex-wrap justify-center gap-3">
-              <Link to="/hair-routine-for-curly-hair" className="px-4 py-2 bg-gray-100 hover:bg-green-100 text-gray-700 hover:text-green-700 rounded-full text-sm font-medium transition-colors">
-                Curly Hair Routine
+              <Link to="/blog/nail-shape-chart" className="px-4 py-2 bg-gray-100 hover:bg-pink-100 text-gray-700 hover:text-pink-700 rounded-full text-sm font-medium transition-colors">
+                Nail Shape Chart
               </Link>
-              <Link to="/hair-routine-for-low-porosity" className="px-4 py-2 bg-gray-100 hover:bg-green-100 text-gray-700 hover:text-green-700 rounded-full text-sm font-medium transition-colors">
-                Low Porosity Care
+              <Link to="/blog/how-to-shape-almond-nails" className="px-4 py-2 bg-gray-100 hover:bg-pink-100 text-gray-700 hover:text-pink-700 rounded-full text-sm font-medium transition-colors">
+                Almond Nail Shaping
               </Link>
-              <Link to="/hair-routine-for-high-porosity" className="px-4 py-2 bg-gray-100 hover:bg-green-100 text-gray-700 hover:text-green-700 rounded-full text-sm font-medium transition-colors">
-                High Porosity Care
+              <Link to="/blog/nail-color-matching-guide" className="px-4 py-2 bg-gray-100 hover:bg-pink-100 text-gray-700 hover:text-pink-700 rounded-full text-sm font-medium transition-colors">
+                Color Matching
               </Link>
-              <Link to="/hair-routine-for-damaged-hair" className="px-4 py-2 bg-gray-100 hover:bg-green-100 text-gray-700 hover:text-green-700 rounded-full text-sm font-medium transition-colors">
-                Damaged Hair Recovery
+              <Link to="/blog/what-are-pink-and-white-nails" className="px-4 py-2 bg-gray-100 hover:bg-pink-100 text-gray-700 hover:text-pink-700 rounded-full text-sm font-medium transition-colors">
+                Pink & White Nails
               </Link>
-              <Link to="/hair-routine-for-hair-growth" className="px-4 py-2 bg-gray-100 hover:bg-green-100 text-gray-700 hover:text-green-700 rounded-full text-sm font-medium transition-colors">
-                Hair Growth Tips
-              </Link>
-              <Link to="/hair-routine-for-frizzy-hair" className="px-4 py-2 bg-gray-100 hover:bg-green-100 text-gray-700 hover:text-green-700 rounded-full text-sm font-medium transition-colors">
-                Frizz Control
+              <Link to="/blog/nail-health-guide" className="px-4 py-2 bg-gray-100 hover:bg-pink-100 text-gray-700 hover:text-pink-700 rounded-full text-sm font-medium transition-colors">
+                Nail Health Tips
               </Link>
             </div>
           </motion.div>
@@ -412,15 +299,15 @@ const Blog = () => {
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="mt-16 bg-gradient-to-r from-green-500 to-yellow-400 rounded-2xl p-8 md:p-12 text-center text-white"
+            className="mt-16 bg-gradient-to-r from-pink-500 to-purple-400 rounded-2xl p-8 md:p-12 text-center text-white"
           >
-            <h2 className="text-3xl font-bold mb-4">Get Your Personalized Hair Care Routine</h2>
+            <h2 className="text-3xl font-bold mb-4">Get Your Personalized Nail Care Routine</h2>
             <p className="text-white/90 mb-6 max-w-2xl mx-auto">
-              Skip the guesswork! Take our 2-minute quiz to discover the perfect routine and products for your unique hair type, porosity, and goals.
+              Skip the guesswork! Take our 2-minute quiz to discover the perfect routine, colors, and shapes for your unique nails.
             </p>
             <Link to="/quiz">
-              <Button className="bg-white text-green-600 hover:bg-gray-100 font-semibold px-8 py-3">
-                Start Free Hair Quiz
+              <Button className="bg-white text-pink-600 hover:bg-gray-100 font-semibold px-8 py-3">
+                Start Free Nail Quiz
                 <ArrowRight className="ml-2 w-5 h-5" />
               </Button>
             </Link>
