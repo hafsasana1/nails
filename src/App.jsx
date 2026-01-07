@@ -22,6 +22,9 @@ import WhatArePinkAndWhiteNails from '@/pages/blog/WhatArePinkAndWhiteNails';
 import NailShapeChart from '@/pages/blog/NailShapeChart';
 import HowToShapeAlmondNails from '@/pages/blog/HowToShapeAlmondNails';
 import NailTypesGuide from '@/pages/blog/NailTypesGuide';
+import NailDesignsGuide from '@/pages/blog/NailDesignsGuide';
+import WeakNailsGuide from '@/pages/blog/WeakNailsGuide';
+import LifestyleNailsGuide from '@/pages/blog/LifestyleNailsGuide';
 
 function App() {
   return (
@@ -44,6 +47,9 @@ function App() {
               <Route path="/blog/nail-shape-chart" element={<NailShapeChart />} />
               <Route path="/blog/how-to-shape-almond-nails" element={<HowToShapeAlmondNails />} />
               <Route path="/blog/natural-gel-acrylic-nails-guide" element={<NailTypesGuide />} />
+              <Route path="/blog/trending-nail-designs-guide" element={<NailDesignsGuide />} />
+              <Route path="/blog/weak-nails-strength-guide" element={<WeakNailsGuide />} />
+              <Route path="/blog/lifestyle-nails-guide" element={<LifestyleNailsGuide />} />
               <Route path="/about" element={<About />} />
               <Route path="/contact" element={<Contact />} />
               <Route path="/privacy" element={<Privacy />} />

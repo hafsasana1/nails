@@ -7,6 +7,39 @@ import { Link } from 'react-router-dom';
 
 const blogPosts = [
   {
+    id: 20,
+    title: 'Weak Nails Recovery: The Definitive 90-Day Guide to Restoring Strength',
+    excerpt: 'Stop peeling and breaking. Learn the science-backed methods to strengthen weak, brittle nails with our expert-designed 90-day recovery protocol.',
+    date: '2026-01-07',
+    readTime: '35 min read',
+    category: 'Health Recovery',
+    slug: '/blog/weak-nails-strength-guide',
+    image: '/attached_assets/stock_images/weak_brittle_nails_t_7ae55154.jpg',
+    wordCount: '3,500+'
+  },
+  {
+    id: 19,
+    title: 'The Complete Occasion Nail Guide: Master Boardroom to Ballroom Styles',
+    excerpt: 'Expert advice on choosing the perfect nail style for every life event. From professional office etiquette to dream bridal manicure trends.',
+    date: '2026-01-07',
+    readTime: '38 min read',
+    category: 'Lifestyle',
+    slug: '/blog/lifestyle-nails-guide',
+    image: '/attached_assets/stock_images/professional_office__6eb807af.jpg',
+    wordCount: '3,200+'
+  },
+  {
+    id: 18,
+    title: 'Trending Nail Designs 2026: The Ultimate Guide to Modern Aesthetics',
+    excerpt: 'Discover the designs dominating social feeds this year. From minimalist quiet luxury to architectural 3D art, we break down every 2026 trend.',
+    date: '2026-01-07',
+    readTime: '40 min read',
+    category: 'Style & Trends',
+    slug: '/blog/trending-nail-designs-guide',
+    image: '/attached_assets/stock_images/modern_trendy_nail_d_8dc69025.jpg',
+    wordCount: '3,800+'
+  },
+  {
     id: 17,
     title: 'Natural, Gel, vs. Acrylic Nails: The Ultimate 2026 Guide to Choosing Your Perfect Manicure',
     excerpt: 'Comprehensive expert guide comparing natural, gel, and acrylic nails. Learn about durability, application processes, maintenance, and how to choose the best type for your lifestyle and nail health.',
