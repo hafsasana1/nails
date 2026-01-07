@@ -9,90 +9,90 @@ const About = () => {
   const values = [
     {
       icon: Heart,
-      title: 'Personalization',
-      description: 'Every person\'s nails are unique. We believe in tailored solutions, not one-size-fits-all approaches.'
+      title: 'Personalized Style',
+      description: 'Your hands are your canvas. We believe in finding the perfect nail style that complements your unique personality and physical features.'
     },
     {
       icon: Zap,
-      title: 'Innovation',
-      description: 'Combining AI technology with nail care expertise to deliver cutting-edge recommendations.'
+      title: 'Trend Innovation',
+      description: 'We blend AI technology with the latest manicure trends to keep your nail game ahead of the curve with fresh ideas.'
     },
     {
       icon: Users,
-      title: 'Community',
-      description: 'Building a supportive community where everyone can achieve their nail health goals together.'
+      title: 'Style Community',
+      description: 'Join a community of enthusiasts sharing inspiration, designs, and the best tips for achieving salon-quality results at home.'
     },
     {
       icon: Award,
-      title: 'Quality',
-      description: 'Recommending only the best products and practices backed by science and experts.'
+      title: 'Expert Quality',
+      description: 'Our style recommendations are curated by professional manicurists and nail artists to ensure high-quality, aesthetic results.'
     }
   ];
 
   const stats = [
-    { number: '50,000+', label: 'Happy Users' },
-    { number: '100,000+', label: 'Routines Generated' },
-    { number: '4.9/5', label: 'Average Rating' },
-    { number: '95%', label: 'Success Rate' }
+    { number: '50,000+', label: 'Style Discoveries' },
+    { number: '100,000+', label: 'Perfect Matches' },
+    { number: '4.9/5', label: 'User Love' },
+    { number: '95%', label: 'Match Accuracy' }
   ];
 
   const experts = [
     {
-      name: 'Dr. Sarah Mitchell',
-      title: 'Chief Science Advisor',
-      credentials: 'Ph.D. in Dermatology, Board-Certified Dermatologist',
-      experience: '15+ years in nail and skin research',
-      image: 'https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=300&h=300&fit=crop&crop=face'
+      name: 'Elena Rodriguez',
+      title: 'Lead Nail Artist',
+      credentials: 'Master Manicurist, Editorial Stylist',
+      experience: '12+ years in high-fashion nail design',
+      image: 'https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=300&h=300&fit=crop&crop=face'
     },
     {
       name: 'Marcus Thompson',
-      title: 'Lead Nail Care Specialist',
-      credentials: 'Licensed Cosmetologist, Master Manicurist',
-      experience: '12+ years in professional nail styling and health',
+      title: 'Style Specialist',
+      credentials: 'Licensed Cosmetologist, Trend Analyst',
+      experience: '10+ years in beauty and nail aesthetics',
       image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=300&h=300&fit=crop&crop=face'
     },
     {
-      name: 'Dr. Emily Chen',
-      title: 'Research Director',
-      credentials: 'M.D., Specialization in Cosmetic Dermatology',
-      experience: '10+ years in clinical nail health research',
-      image: 'https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=300&h=300&fit=crop&crop=face'
+      name: 'Dr. Sarah Mitchell',
+      title: 'Science & Health Advisor',
+      credentials: 'Ph.D. in Dermatology, Nail Health Expert',
+      experience: '15+ years in nail structure research',
+      image: 'https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=300&h=300&fit=crop&crop=face'
     }
   ];
 
   const credentials = [
     {
       icon: GraduationCap,
-      title: 'Expert-Reviewed Content',
-      description: 'All articles and recommendations are reviewed by licensed dermatologists and certified nail specialists.'
+      title: 'Artist-Curated Styles',
+      description: 'Every recommendation is inspired by professional nail artists and global manicure trends.'
     },
     {
       icon: BookOpen,
-      title: 'Science-Backed Research',
-      description: 'Our advice is based on peer-reviewed studies and clinical research in nail care science.'
+      title: 'Aesthetic Research',
+      description: 'Our design matches are based on color theory, hand anatomy, and style psychology.'
     },
     {
       icon: Shield,
-      title: 'Trusted Methodology',
-      description: 'Our AI algorithm is developed in collaboration with nail care professionals and continuously updated.'
+      title: 'Verified Techniques',
+      description: 'We only recommend shapes and types that are proven to be both beautiful and practical for your lifestyle.'
     },
     {
       icon: CheckCircle,
-      title: 'Transparent Practices',
-      description: 'We clearly disclose our sources, methodology, and any affiliate relationships in our content.'
+      title: 'Transparent Inspiration',
+      description: 'We provide clear visual guides and step-by-step logic for every style we recommend.'
     }
   ];
 
   const schemaMarkup = {
     "@context": "https://schema.org",
     "@type": "AboutPage",
-    "name": "About Nails Quiz",
-    "description": "Learn about Nails Quiz's expert team, mission, and commitment to providing science-backed, personalized nail care solutions.",
+    "name": "About Nails Quiz - Your Nail Style Destination",
+    "description": "Discover the mission behind Nails Quiz: helping you find the perfect nail ideas, shapes, and styles using AI and expert artistry.",
     "url": "https://nailsquiz.com/about",
     "mainEntity": {
       "@type": "Organization",
       "name": "Nails Quiz",
-      "description": "AI-powered personalized nail care solutions backed by expert knowledge",
+      "description": "AI-powered personalized nail style and design recommendations",
       "foundingDate": "2023",
       "url": "https://nailsquiz.com",
       "sameAs": [
@@ -101,43 +101,11 @@ const About = () => {
         "https://twitter.com/nailsquiz"
       ],
       "knowsAbout": [
-        "Nail Care",
-        "Dermatology",
-        "Nail Health",
-        "Manicure Techniques",
-        "Nail Anatomy"
-      ],
-      "employee": [
-        {
-          "@type": "Person",
-          "name": "Dr. Sarah Mitchell",
-          "jobTitle": "Chief Science Advisor",
-          "hasCredential": {
-            "@type": "EducationalOccupationalCredential",
-            "credentialCategory": "degree",
-            "name": "Ph.D. in Dermatology"
-          }
-        },
-        {
-          "@type": "Person",
-          "name": "Marcus Thompson",
-          "jobTitle": "Lead Nail Care Specialist",
-          "hasCredential": {
-            "@type": "EducationalOccupationalCredential",
-            "credentialCategory": "license",
-            "name": "Licensed Cosmetologist"
-          }
-        },
-        {
-          "@type": "Person",
-          "name": "Dr. Emily Chen",
-          "jobTitle": "Research Director",
-          "hasCredential": {
-            "@type": "EducationalOccupationalCredential",
-            "credentialCategory": "degree",
-            "name": "M.D. in Cosmetic Dermatology"
-          }
-        }
+        "Nail Art",
+        "Manicure Trends",
+        "Nail Shapes",
+        "Color Theory",
+        "Hand Aesthetics"
       ]
     }
   };
@@ -145,21 +113,19 @@ const About = () => {
   return (
     <>
       <Helmet>
-        <title>About Nails Quiz - Expert Nail Care Team & Our Mission | E-E-A-T Credentials</title>
-        <meta name="description" content="Meet Nails Quiz's expert team of dermatologists and nail care specialists. Learn about our science-backed approach to personalized nail care solutions." />
-                <meta name="robots" content="index, follow" />
+        <title>About Nails Quiz - Discover Your Perfect Nail Style & Ideas</title>
+        <meta name="description" content="Learn how Nails Quiz uses AI and expert artistry to help you find your perfect nail shape, color, and design. Meet our team of style experts." />
+        <meta name="robots" content="index, follow" />
         <link rel="canonical" href="https://nailsquiz.com/about" />
-        
-        <meta property="og:title" content="About Nails Quiz - Expert Nail Care Team" />
-        <meta property="og:description" content="Meet our team of dermatologists and nail care specialists committed to science-backed nail care." />
+        <meta property="og:title" content="About Nails Quiz - Expert Nail Style Guidance" />
+        <meta property="og:description" content="Discover the secret to perfect nails. Our team of artists and experts are here to guide your style journey." />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://nailsquiz.com/about" />
-        
         <script type="application/ld+json">{JSON.stringify(schemaMarkup)}</script>
       </Helmet>
 
       <div className="min-h-screen bg-white">
-        <section className="relative overflow-hidden bg-gradient-to-br from-green-50 via-yellow-50 to-white py-10">
+        <section className="relative overflow-hidden bg-gradient-to-br from-pink-50 via-purple-50 to-white py-10">
           <div className="container mx-auto px-4 max-w-5xl">
             <div className="grid md:grid-cols-2 gap-8 items-center">
               <motion.div
@@ -169,26 +135,26 @@ const About = () => {
                 className="space-y-4"
               >
                 <h1 className="text-xl md:text-2xl font-bold text-gray-900 leading-tight">
-                  Transforming Nail Care with{' '}
-                  <span className="bg-gradient-to-r from-green-500 to-yellow-400 bg-clip-text text-transparent">
-                    AI & Expertise
+                  Discover Your Signature Style with{' '}
+                  <span className="bg-gradient-to-r from-pink-500 to-purple-400 bg-clip-text text-transparent">
+                    AI & Artistry
                   </span>
                 </h1>
                 <p className="text-sm text-gray-600 leading-relaxed">
-                  Nails Quiz combines artificial intelligence with professional nail care knowledge from certified experts to deliver personalized routines that actually work.
+                  Nails Quiz combines intelligent analysis with professional manicure aesthetics to help you discover the perfect nail ideas that celebrate your unique beauty.
                 </p>
                 <div className="flex flex-wrap gap-2 pt-2">
-                  <div className="flex items-center gap-1.5 bg-green-100 px-3 py-1.5 rounded-full">
-                    <CheckCircle className="w-3.5 h-3.5 text-green-600" />
-                    <span className="text-green-700 font-medium text-xs">Expert-Reviewed</span>
+                  <div className="flex items-center gap-1.5 bg-pink-100 px-3 py-1.5 rounded-full">
+                    <CheckCircle className="w-3.5 h-3.5 text-pink-600" />
+                    <span className="text-pink-700 font-medium text-xs">Artist-Reviewed</span>
                   </div>
-                  <div className="flex items-center gap-1.5 bg-yellow-100 px-3 py-1.5 rounded-full">
-                    <Shield className="w-3.5 h-3.5 text-yellow-600" />
-                    <span className="text-yellow-700 font-medium text-xs">Science-Backed</span>
+                  <div className="flex items-center gap-1.5 bg-purple-100 px-3 py-1.5 rounded-full">
+                    <Shield className="w-3.5 h-3.5 text-purple-600" />
+                    <span className="text-purple-700 font-medium text-xs">Aesthetic-First</span>
                   </div>
                   <div className="flex items-center gap-1.5 bg-blue-100 px-3 py-1.5 rounded-full">
                     <Star className="w-3.5 h-3.5 text-blue-600" />
-                    <span className="text-blue-700 font-medium text-xs">Trusted by 50K+ Users</span>
+                    <span className="text-blue-700 font-medium text-xs">50K+ Style Discoveries</span>
                   </div>
                 </div>
               </motion.div>
@@ -199,7 +165,12 @@ const About = () => {
                 transition={{ duration: 0.8, delay: 0.2 }}
                 className="relative"
               >
-                <img alt="Woman with beautiful healthy nails following personalized nail care routine" className="rounded-2xl shadow-2xl w-full" src="/images/about-hero.webp" loading="lazy" />
+                <img 
+                  alt="Elegant manicure with stylish nail art design" 
+                  className="rounded-2xl shadow-2xl w-full object-cover aspect-[4/3]" 
+                  src="/attached_assets/stock_images/beautiful_stylish_na_8c4a5032.jpg" 
+                  loading="lazy" 
+                />
               </motion.div>
             </div>
           </div>
@@ -213,9 +184,9 @@ const About = () => {
               viewport={{ once: true }}
               className="text-center mb-8"
             >
-              <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-2">Meet Our Expert Team</h2>
+              <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-2">Meet Our Style Curators</h2>
               <p className="text-sm text-gray-600 max-w-2xl mx-auto">
-                Our recommendations are developed and reviewed by certified professionals with decades of experience.
+                Our recommendations are curated by nail artists and beauty specialists with a passion for aesthetics.
               </p>
             </motion.div>
 
@@ -232,18 +203,18 @@ const About = () => {
                   <img
                     src={expert.image}
                     alt={expert.name}
-                    className="w-20 h-20 rounded-full mx-auto mb-4 object-cover border-2 border-green-100"
+                    className="w-20 h-20 rounded-full mx-auto mb-4 object-cover border-2 border-pink-100"
                     loading="lazy"
                   />
                   <h3 className="text-sm font-bold text-gray-900 mb-0.5">{expert.name}</h3>
-                  <p className="text-green-600 font-medium text-xs mb-2">{expert.title}</p>
+                  <p className="text-pink-600 font-medium text-xs mb-2">{expert.title}</p>
                   <div className="space-y-1 text-xs text-gray-600">
                     <p className="flex items-center justify-center gap-1.5">
-                      <GraduationCap className="w-3 h-3 text-yellow-500" />
+                      <GraduationCap className="w-3 h-3 text-purple-500" />
                       {expert.credentials}
                     </p>
                     <p className="flex items-center justify-center gap-1.5">
-                      <Award className="w-3 h-3 text-green-500" />
+                      <Award className="w-3 h-3 text-pink-500" />
                       {expert.experience}
                     </p>
                   </div>
@@ -253,7 +224,7 @@ const About = () => {
           </div>
         </section>
 
-        <section className="py-10 bg-gradient-to-br from-green-50 to-yellow-50">
+        <section className="py-10 bg-gradient-to-br from-pink-50 to-purple-50">
           <div className="container mx-auto px-4 max-w-5xl">
             <motion.div
               initial={{ opacity: 0, y: 30 }}
@@ -261,9 +232,9 @@ const About = () => {
               viewport={{ once: true }}
               className="text-center mb-8"
             >
-              <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-2">Our Expertise & Credentials</h2>
+              <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-2">Our Aesthetic Framework</h2>
               <p className="text-sm text-gray-600 max-w-2xl mx-auto">
-                We\'re committed to providing trustworthy, expert-backed information.
+                We combine science and art to find your perfect manicure match.
               </p>
             </motion.div>
 
@@ -278,7 +249,7 @@ const About = () => {
                   className="bg-white rounded-xl p-5 shadow-md flex gap-4"
                 >
                   <div className="flex-shrink-0">
-                    <div className="w-10 h-10 bg-gradient-to-r from-green-500 to-yellow-400 rounded-lg flex items-center justify-center">
+                    <div className="w-10 h-10 bg-gradient-to-r from-pink-500 to-purple-400 rounded-lg flex items-center justify-center">
                       <cred.icon className="w-5 h-5 text-white" />
                     </div>
                   </div>
@@ -300,12 +271,12 @@ const About = () => {
               viewport={{ once: true }}
               className="max-w-2xl mx-auto text-center space-y-4"
             >
-              <div className="w-10 h-10 bg-gradient-to-r from-green-500 to-yellow-400 rounded-full flex items-center justify-center mx-auto">
+              <div className="w-10 h-10 bg-gradient-to-r from-pink-500 to-purple-400 rounded-full flex items-center justify-center mx-auto">
                 <Target className="w-4 h-4 text-white" />
               </div>
-              <h2 className="text-xl md:text-2xl font-bold text-gray-900">Our Mission</h2>
+              <h2 className="text-xl md:text-2xl font-bold text-gray-900">Our Vision</h2>
               <p className="text-sm text-gray-600 leading-relaxed">
-                We\'re on a mission to make professional-grade nail care accessible to everyone. By leveraging AI technology and insights from certified experts, we help people discover routines tailored to their unique nail health needs.
+                Our vision is to empower every individual to express their unique style through the art of nail design. By providing professional-grade style matching to everyone, we make beauty discovery easy, fun, and deeply personal.
               </p>
             </motion.div>
           </div>
@@ -323,7 +294,7 @@ const About = () => {
                   transition={{ delay: index * 0.1 }}
                   className="text-center"
                 >
-                  <p className="text-2xl md:text-3xl font-bold bg-gradient-to-r from-green-500 to-yellow-400 bg-clip-text text-transparent mb-1">
+                  <p className="text-2xl md:text-3xl font-bold bg-gradient-to-r from-pink-500 to-purple-400 bg-clip-text text-transparent mb-1">
                     {stat.number}
                   </p>
                   <p className="text-gray-600 font-medium text-sm">{stat.label}</p>
@@ -341,8 +312,8 @@ const About = () => {
               viewport={{ once: true }}
               className="text-center mb-8"
             >
-              <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-2">Our Values</h2>
-              <p className="text-sm text-gray-600">What drives us to deliver the best nail care solutions</p>
+              <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-2">Our Style Values</h2>
+              <p className="text-sm text-gray-600">What inspires our nail style recommendations</p>
             </motion.div>
 
             <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-5">
@@ -355,7 +326,7 @@ const About = () => {
                   transition={{ delay: index * 0.1 }}
                   className="text-center space-y-3 group"
                 >
-                  <div className="w-10 h-10 bg-gradient-to-r from-green-500 to-yellow-400 rounded-lg flex items-center justify-center mx-auto group-hover:scale-110 transition-transform">
+                  <div className="w-10 h-10 bg-gradient-to-r from-pink-500 to-purple-400 rounded-lg flex items-center justify-center mx-auto group-hover:scale-110 transition-transform">
                     <value.icon className="w-4 h-4 text-white" />
                   </div>
                   <h3 className="text-base font-bold text-gray-900">{value.title}</h3>
@@ -366,59 +337,7 @@ const About = () => {
           </div>
         </section>
 
-        <section className="py-10 bg-gradient-to-br from-gray-50 to-white">
-          <div className="container mx-auto px-4 max-w-5xl">
-            <motion.div
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              className="text-center mb-8"
-            >
-              <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-2">How It Works</h2>
-              <p className="text-sm text-gray-600">Simple, fast, and personalized</p>
-            </motion.div>
-
-            <div className="grid md:grid-cols-3 gap-5">
-              {[
-                {
-                  step: '01',
-                  title: 'Take the Quiz',
-                  description: 'Answer simple questions about your nail type, concerns, and goals.'
-                },
-                {
-                  step: '02',
-                  title: 'AI Analysis',
-                  description: 'Our AI analyzes your answers using clinically-validated nail care research.'
-                },
-                {
-                  step: '03',
-                  title: 'Get Your Routine',
-                  description: 'Receive a personalized routine reviewed by certified specialists.'
-                }
-              ].map((item, index) => (
-                <motion.div
-                  key={index}
-                  initial={{ opacity: 0, y: 30 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ delay: index * 0.2 }}
-                  className="relative"
-                >
-                  <div className="bg-white rounded-xl shadow-md p-5 space-y-3 hover:shadow-lg transition-shadow">
-                    <div className="text-4xl font-bold text-green-500/20">{item.step}</div>
-                    <h3 className="text-base font-bold text-gray-900">{item.title}</h3>
-                    <p className="text-gray-600 text-sm">{item.description}</p>
-                  </div>
-                  {index < 2 && (
-                    <div className="hidden md:block absolute top-1/2 -right-4 w-8 h-0.5 bg-gradient-to-r from-green-500 to-yellow-400"></div>
-                  )}
-                </motion.div>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        <section className="py-10 bg-gradient-to-r from-green-500 to-yellow-400">
+        <section className="py-10 bg-gradient-to-r from-pink-500 to-purple-400">
           <div className="container mx-auto px-4 text-center">
             <motion.div
               initial={{ opacity: 0, y: 30 }}
@@ -428,14 +347,14 @@ const About = () => {
             >
               <Sparkles className="w-10 h-10 text-white mx-auto" />
               <h2 className="text-xl md:text-2xl font-bold text-white">
-                Ready to Transform Your Nails?
+                Ready for Your Next Manicure?
               </h2>
               <p className="text-sm text-white/90">
-                Join thousands who\'ve already discovered their perfect nail care routine
+                Discover the perfect nail ideas that will make your hands stand out
               </p>
               <Link to="/quiz">
-                <Button size="default" className="bg-white text-green-600 hover:bg-gray-100 font-semibold px-6 py-2">
-                  Start Your Journey
+                <Button size="default" className="bg-white text-pink-600 hover:bg-gray-100 font-semibold px-6 py-2">
+                  Discover Your Style
                 </Button>
               </Link>
             </motion.div>
