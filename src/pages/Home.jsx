@@ -21,7 +21,8 @@ import {
   Shield,
   Droplet,
   Briefcase,
-  PartyPopper
+  PartyPopper,
+  HelpCircle
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 
