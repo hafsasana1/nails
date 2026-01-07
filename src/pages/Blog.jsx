@@ -7,6 +7,17 @@ import { Link } from 'react-router-dom';
 
 const blogPosts = [
   {
+    id: 11,
+    title: 'Solar Pink and White Nails: The Ultimate Guide to the Permanent French Manicure',
+    excerpt: 'Discover why Solar nails are the premium choice for durability and style. Learn the application process, maintenance tips, and why they outperform traditional acrylics.',
+    date: '2026-01-07',
+    readTime: '25 min read',
+    category: 'Nail Technology',
+    slug: '/blog/solar-pink-and-white-nails',
+    image: 'https://nailsquiz.com/attached_assets/stock_images/pink_and_white_nails_77b3d333.jpg',
+    wordCount: '2,200+'
+  },
+  {
     id: 1,
     title: 'The Science of Nail Color Matching: Finding Your Perfect Shade for Every Skin Tone',
     excerpt: 'Unlock the secrets of nail color matching. This 2,400+ word expert guide explores color theory, skin undertones, and shade recommendations for every complexion.',
