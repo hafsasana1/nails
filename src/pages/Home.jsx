@@ -34,7 +34,7 @@ const Home = () => {
     "@graph": [
       {
         "@type": "SoftwareApplication",
-        "name": "Nail Quiz - Find Your Perfect Nail Style",
+        "name": "Nails Quiz - Find Your Perfect Nail Style",
         "alternateName": "Free Nail Style Quiz",
         "applicationCategory": "LifestyleApplication",
         "applicationSubCategory": "Beauty & Personal Care",

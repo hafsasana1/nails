@@ -10,17 +10,17 @@ const About = () => {
     {
       icon: Heart,
       title: 'Personalization',
-      description: 'Every person\'s hair is unique. We believe in tailored solutions, not one-size-fits-all approaches.'
+      description: 'Every person\'s nails are unique. We believe in tailored solutions, not one-size-fits-all approaches.'
     },
     {
       icon: Zap,
       title: 'Innovation',
-      description: 'Combining AI technology with hair care expertise to deliver cutting-edge recommendations.'
+      description: 'Combining AI technology with nail care expertise to deliver cutting-edge recommendations.'
     },
     {
       icon: Users,
       title: 'Community',
-      description: 'Building a supportive community where everyone can achieve their hair goals together.'
+      description: 'Building a supportive community where everyone can achieve their nail health goals together.'
     },
     {
       icon: Award,
@@ -40,22 +40,22 @@ const About = () => {
     {
       name: 'Dr. Sarah Mitchell',
       title: 'Chief Science Advisor',
-      credentials: 'Ph.D. in Dermatology, Board-Certified Trichologist',
-      experience: '15+ years in hair and scalp research',
+      credentials: 'Ph.D. in Dermatology, Board-Certified Dermatologist',
+      experience: '15+ years in nail and skin research',
       image: 'https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=300&h=300&fit=crop&crop=face'
     },
     {
       name: 'Marcus Thompson',
-      title: 'Lead Hair Care Specialist',
-      credentials: 'Licensed Cosmetologist, Master Colorist',
-      experience: '12+ years in professional hair styling',
+      title: 'Lead Nail Care Specialist',
+      credentials: 'Licensed Cosmetologist, Master Manicurist',
+      experience: '12+ years in professional nail styling and health',
       image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=300&h=300&fit=crop&crop=face'
     },
     {
       name: 'Dr. Emily Chen',
       title: 'Research Director',
       credentials: 'M.D., Specialization in Cosmetic Dermatology',
-      experience: '10+ years in clinical hair research',
+      experience: '10+ years in clinical nail health research',
       image: 'https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=300&h=300&fit=crop&crop=face'
     }
   ];
@@ -64,17 +64,17 @@ const About = () => {
     {
       icon: GraduationCap,
       title: 'Expert-Reviewed Content',
-      description: 'All articles and recommendations are reviewed by licensed dermatologists and certified trichologists.'
+      description: 'All articles and recommendations are reviewed by licensed dermatologists and certified nail specialists.'
     },
     {
       icon: BookOpen,
       title: 'Science-Backed Research',
-      description: 'Our advice is based on peer-reviewed studies and clinical research in hair care science.'
+      description: 'Our advice is based on peer-reviewed studies and clinical research in nail care science.'
     },
     {
       icon: Shield,
       title: 'Trusted Methodology',
-      description: 'Our AI algorithm is developed in collaboration with hair care professionals and continuously updated.'
+      description: 'Our AI algorithm is developed in collaboration with nail care professionals and continuously updated.'
     },
     {
       icon: CheckCircle,
@@ -86,27 +86,26 @@ const About = () => {
   const schemaMarkup = {
     "@context": "https://schema.org",
     "@type": "AboutPage",
-    "name": "About Hair Routine Generator",
-    "description": "Learn about Hair Routine Generator's expert team, mission, and commitment to providing science-backed, personalized hair care solutions.",
-    "url": "https://hairroutinegen.com/about",
+    "name": "About Nails Quiz",
+    "description": "Learn about Nails Quiz's expert team, mission, and commitment to providing science-backed, personalized nail care solutions.",
+    "url": "https://nailsquiz.com/about",
     "mainEntity": {
       "@type": "Organization",
-      "name": "Hair Routine Generator",
-      "description": "AI-powered personalized hair care solutions backed by expert knowledge",
+      "name": "Nails Quiz",
+      "description": "AI-powered personalized nail care solutions backed by expert knowledge",
       "foundingDate": "2023",
-      "url": "https://hairroutinegen.com",
+      "url": "https://nailsquiz.com",
       "sameAs": [
-        "https://facebook.com/hairgen",
-        "https://instagram.com/hairgen",
-        "https://twitter.com/hairgen"
+        "https://facebook.com/nailsquiz",
+        "https://instagram.com/nailsquiz",
+        "https://twitter.com/nailsquiz"
       ],
       "knowsAbout": [
-        "Hair Care",
-        "Trichology",
+        "Nail Care",
         "Dermatology",
-        "Hair Porosity",
-        "Curly Hair Care",
-        "Hair Health"
+        "Nail Health",
+        "Manicure Techniques",
+        "Nail Anatomy"
       ],
       "employee": [
         {
@@ -122,7 +121,7 @@ const About = () => {
         {
           "@type": "Person",
           "name": "Marcus Thompson",
-          "jobTitle": "Lead Hair Care Specialist",
+          "jobTitle": "Lead Nail Care Specialist",
           "hasCredential": {
             "@type": "EducationalOccupationalCredential",
             "credentialCategory": "license",
@@ -146,15 +145,15 @@ const About = () => {
   return (
     <>
       <Helmet>
-        <title>About Hair Routine Generator - Expert Hair Care Team & Our Mission | E-E-A-T Credentials</title>
-        <meta name="description" content="Meet Hair Routine Generator's expert team of dermatologists, trichologists, and hair care specialists. Learn about our science-backed approach to personalized hair care solutions." />
+        <title>About Nails Quiz - Expert Nail Care Team & Our Mission | E-E-A-T Credentials</title>
+        <meta name="description" content="Meet Nails Quiz's expert team of dermatologists and nail care specialists. Learn about our science-backed approach to personalized nail care solutions." />
                 <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://hairroutinegen.com/about" />
+        <link rel="canonical" href="https://nailsquiz.com/about" />
         
-        <meta property="og:title" content="About Hair Routine Generator - Expert Hair Care Team" />
-        <meta property="og:description" content="Meet our team of dermatologists, trichologists, and hair care specialists committed to science-backed hair care." />
+        <meta property="og:title" content="About Nails Quiz - Expert Nail Care Team" />
+        <meta property="og:description" content="Meet our team of dermatologists and nail care specialists committed to science-backed nail care." />
         <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://hairroutinegen.com/about" />
+        <meta property="og:url" content="https://nailsquiz.com/about" />
         
         <script type="application/ld+json">{JSON.stringify(schemaMarkup)}</script>
       </Helmet>
@@ -170,13 +169,13 @@ const About = () => {
                 className="space-y-4"
               >
                 <h1 className="text-xl md:text-2xl font-bold text-gray-900 leading-tight">
-                  Transforming Hair Care with{' '}
+                  Transforming Nail Care with{' '}
                   <span className="bg-gradient-to-r from-green-500 to-yellow-400 bg-clip-text text-transparent">
                     AI & Expertise
                   </span>
                 </h1>
                 <p className="text-sm text-gray-600 leading-relaxed">
-                  Hair Routine Generator combines artificial intelligence with professional hair care knowledge from certified experts to deliver personalized routines that actually work.
+                  Nails Quiz combines artificial intelligence with professional nail care knowledge from certified experts to deliver personalized routines that actually work.
                 </p>
                 <div className="flex flex-wrap gap-2 pt-2">
                   <div className="flex items-center gap-1.5 bg-green-100 px-3 py-1.5 rounded-full">
@@ -200,7 +199,7 @@ const About = () => {
                 transition={{ duration: 0.8, delay: 0.2 }}
                 className="relative"
               >
-                <img alt="Woman with beautiful healthy hair following personalized hair care routine" className="rounded-2xl shadow-2xl w-full" src="/images/about-hero.webp" loading="lazy" />
+                <img alt="Woman with beautiful healthy nails following personalized nail care routine" className="rounded-2xl shadow-2xl w-full" src="/images/about-hero.webp" loading="lazy" />
               </motion.div>
             </div>
           </div>
@@ -264,7 +263,7 @@ const About = () => {
             >
               <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-2">Our Expertise & Credentials</h2>
               <p className="text-sm text-gray-600 max-w-2xl mx-auto">
-                We're committed to providing trustworthy, expert-backed information.
+                We\'re committed to providing trustworthy, expert-backed information.
               </p>
             </motion.div>
 
@@ -306,7 +305,7 @@ const About = () => {
               </div>
               <h2 className="text-xl md:text-2xl font-bold text-gray-900">Our Mission</h2>
               <p className="text-sm text-gray-600 leading-relaxed">
-                We're on a mission to make professional-grade hair care accessible to everyone. By leveraging AI technology and insights from certified experts, we help people discover routines tailored to their unique hair needs.
+                We\'re on a mission to make professional-grade nail care accessible to everyone. By leveraging AI technology and insights from certified experts, we help people discover routines tailored to their unique nail health needs.
               </p>
             </motion.div>
           </div>
@@ -343,7 +342,7 @@ const About = () => {
               className="text-center mb-8"
             >
               <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-2">Our Values</h2>
-              <p className="text-sm text-gray-600">What drives us to deliver the best hair care solutions</p>
+              <p className="text-sm text-gray-600">What drives us to deliver the best nail care solutions</p>
             </motion.div>
 
             <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-5">
@@ -384,12 +383,12 @@ const About = () => {
                 {
                   step: '01',
                   title: 'Take the Quiz',
-                  description: 'Answer 8 simple questions about your hair type, concerns, and goals.'
+                  description: 'Answer simple questions about your nail type, concerns, and goals.'
                 },
                 {
                   step: '02',
                   title: 'AI Analysis',
-                  description: 'Our AI analyzes your answers using clinically-validated hair care research.'
+                  description: 'Our AI analyzes your answers using clinically-validated nail care research.'
                 },
                 {
                   step: '03',
@@ -429,10 +428,10 @@ const About = () => {
             >
               <Sparkles className="w-10 h-10 text-white mx-auto" />
               <h2 className="text-xl md:text-2xl font-bold text-white">
-                Ready to Transform Your Hair?
+                Ready to Transform Your Nails?
               </h2>
               <p className="text-sm text-white/90">
-                Join thousands who've already discovered their perfect hair care routine
+                Join thousands who\'ve already discovered their perfect nail care routine
               </p>
               <Link to="/quiz">
                 <Button size="default" className="bg-white text-green-600 hover:bg-gray-100 font-semibold px-6 py-2">
