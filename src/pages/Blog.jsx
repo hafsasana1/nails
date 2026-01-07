@@ -7,6 +7,17 @@ import { Link } from 'react-router-dom';
 
 const blogPosts = [
   {
+    id: 17,
+    title: 'Natural, Gel, vs. Acrylic Nails: The Ultimate 2026 Guide to Choosing Your Perfect Manicure',
+    excerpt: 'Comprehensive expert guide comparing natural, gel, and acrylic nails. Learn about durability, application processes, maintenance, and how to choose the best type for your lifestyle and nail health.',
+    date: '2026-01-07',
+    readTime: '45 min read',
+    category: 'Expert Guide',
+    slug: '/blog/natural-gel-acrylic-nails-guide',
+    image: '/attached_assets/stock_images/professional_manicur_ded17674.jpg',
+    wordCount: '3,500+'
+  },
+  {
     id: 16,
     title: 'How to Shape Almond Nails: The Definitive Step-by-Step Guide',
     excerpt: 'Master the art of shaping almond nails at home with our professional tutorial. Learn filing techniques, essential tools, and maintenance tips for the most elegant manicure.',

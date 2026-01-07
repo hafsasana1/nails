@@ -21,6 +21,7 @@ import SolarPinkAndWhiteNails from '@/pages/blog/SolarPinkAndWhiteNails';
 import WhatArePinkAndWhiteNails from '@/pages/blog/WhatArePinkAndWhiteNails';
 import NailShapeChart from '@/pages/blog/NailShapeChart';
 import HowToShapeAlmondNails from '@/pages/blog/HowToShapeAlmondNails';
+import NailTypesGuide from '@/pages/blog/NailTypesGuide';
 
 function App() {
   return (
@@ -42,6 +43,7 @@ function App() {
               <Route path="/blog/what-are-pink-and-white-nails" element={<WhatArePinkAndWhiteNails />} />
               <Route path="/blog/nail-shape-chart" element={<NailShapeChart />} />
               <Route path="/blog/how-to-shape-almond-nails" element={<HowToShapeAlmondNails />} />
+              <Route path="/blog/natural-gel-acrylic-nails-guide" element={<NailTypesGuide />} />
               <Route path="/about" element={<About />} />
               <Route path="/contact" element={<Contact />} />
               <Route path="/privacy" element={<Privacy />} />
