@@ -29,7 +29,7 @@ const blogPosts = [
     wordCount: '2,400+'
   },
   {
-    id: 2,
+    id: 12,
     title: 'The Ultimate Guide to Seasonal Nail Care: Protecting Your Manicure Year-Round',
     excerpt: 'Discover how to adapt your nail care routine for every season. Expert tips for protecting nails in winter, spring, summer, and fall for long-lasting health and beauty.',
     date: '2026-01-07',
@@ -40,7 +40,7 @@ const blogPosts = [
     wordCount: '1,800+'
   },
   {
-    id: 3,
+    id: 13,
     title: 'Understanding Hair Porosity: A Complete Guide',
     excerpt: 'Learn how to determine your hair porosity and why it matters for choosing the right products. Discover the float test, care tips for all porosity types, and expert product recommendations.',
     date: '2025-12-15',
