@@ -14,6 +14,14 @@ import Contact from '@/pages/Contact';
 import Privacy from '@/pages/Privacy';
 import Terms from '@/pages/Terms';
 import Disclaimer from '@/pages/Disclaimer';
+import NailShapes from '@/pages/NailShapes';
+import NailTypes from '@/pages/NailTypes';
+import ColorMatching from '@/pages/ColorMatching';
+import NailDesigns from '@/pages/NailDesigns';
+import WeakNails from '@/pages/WeakNails';
+import NailCare from '@/pages/NailCare';
+import OfficeNails from '@/pages/OfficeNails';
+import SpecialOccasions from '@/pages/SpecialOccasions';
 import NailHealthGuide from '@/pages/blog/NailHealthGuide';
 import SeasonalNailCareGuide from '@/pages/blog/SeasonalNailCareGuide';
 import NailColorMatchingGuide from '@/pages/blog/NailColorMatchingGuide';
@@ -50,6 +58,14 @@ function App() {
               <Route path="/blog/trending-nail-designs-guide" element={<NailDesignsGuide />} />
               <Route path="/blog/weak-nails-strength-guide" element={<WeakNailsGuide />} />
               <Route path="/blog/lifestyle-nails-guide" element={<LifestyleNailsGuide />} />
+              <Route path="/nail-shapes" element={<NailShapes />} />
+              <Route path="/nail-types" element={<NailTypes />} />
+              <Route path="/color-matching" element={<ColorMatching />} />
+              <Route path="/nail-designs" element={<NailDesigns />} />
+              <Route path="/weak-nails" element={<WeakNails />} />
+              <Route path="/nail-care" element={<NailCare />} />
+              <Route path="/office-nails" element={<OfficeNails />} />
+              <Route path="/special-occasions" element={<SpecialOccasions />} />
               <Route path="/about" element={<About />} />
               <Route path="/contact" element={<Contact />} />
               <Route path="/privacy" element={<Privacy />} />

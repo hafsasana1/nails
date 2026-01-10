@@ -132,14 +132,14 @@ const Home = () => {
   ];
 
   const targetAudiences = [
-    { icon: Scissors, title: 'Nail Shapes', subtitle: 'Oval, Almond, Coffin', link: '/quiz', color: 'from-purple-500 to-violet-600', bgColor: 'bg-purple-50', textColor: 'text-purple-600' },
-    { icon: Layers, title: 'Nail Types', subtitle: 'Natural, Gel, Acrylic', link: '/quiz', color: 'from-teal-500 to-cyan-600', bgColor: 'bg-teal-50', textColor: 'text-teal-600' },
-    { icon: Palette, title: 'Color Matching', subtitle: 'For Your Skin Tone', link: '/quiz', color: 'from-blue-500 to-indigo-600', bgColor: 'bg-blue-50', textColor: 'text-blue-600' },
-    { icon: TrendingUp, title: 'Nail Designs', subtitle: 'Trending Styles', link: '/quiz', color: 'from-pink-500 to-rose-600', bgColor: 'bg-pink-50', textColor: 'text-pink-600' },
-    { icon: Shield, title: 'Weak Nails', subtitle: 'Strength & Care', link: '/quiz', color: 'from-amber-500 to-orange-600', bgColor: 'bg-amber-50', textColor: 'text-amber-600' },
-    { icon: Droplet, title: 'Nail Care', subtitle: 'Tips & Routines', link: '/quiz', color: 'from-emerald-500 to-green-600', bgColor: 'bg-emerald-50', textColor: 'text-emerald-600' },
-    { icon: Briefcase, title: 'Office Nails', subtitle: 'Professional Styles', link: '/quiz', color: 'from-slate-500 to-gray-600', bgColor: 'bg-slate-50', textColor: 'text-slate-600' },
-    { icon: PartyPopper, title: 'Special Occasions', subtitle: 'Wedding & Party', link: '/quiz', color: 'from-yellow-500 to-amber-600', bgColor: 'bg-yellow-50', textColor: 'text-yellow-600' }
+    { icon: Scissors, title: 'Nail Shapes', subtitle: 'Oval, Almond, Coffin', link: '/nail-shapes', color: 'from-purple-500 to-violet-600', bgColor: 'bg-purple-50', textColor: 'text-purple-600' },
+    { icon: Layers, title: 'Nail Types', subtitle: 'Natural, Gel, Acrylic', link: '/nail-types', color: 'from-teal-500 to-cyan-600', bgColor: 'bg-teal-50', textColor: 'text-teal-600' },
+    { icon: Palette, title: 'Color Matching', subtitle: 'For Your Skin Tone', link: '/color-matching', color: 'from-blue-500 to-indigo-600', bgColor: 'bg-blue-50', textColor: 'text-blue-600' },
+    { icon: TrendingUp, title: 'Nail Designs', subtitle: 'Trending Styles', link: '/nail-designs', color: 'from-pink-500 to-rose-600', bgColor: 'bg-pink-50', textColor: 'text-pink-600' },
+    { icon: Shield, title: 'Weak Nails', subtitle: 'Strength & Care', link: '/weak-nails', color: 'from-amber-500 to-orange-600', bgColor: 'bg-amber-50', textColor: 'text-amber-600' },
+    { icon: Droplet, title: 'Nail Care', subtitle: 'Tips & Routines', link: '/nail-care', color: 'from-emerald-500 to-green-600', bgColor: 'bg-emerald-50', textColor: 'text-emerald-600' },
+    { icon: Briefcase, title: 'Office Nails', subtitle: 'Professional Styles', link: '/office-nails', color: 'from-slate-500 to-gray-600', bgColor: 'bg-slate-50', textColor: 'text-slate-600' },
+    { icon: PartyPopper, title: 'Special Occasions', subtitle: 'Wedding & Party', link: '/special-occasions', color: 'from-yellow-500 to-amber-600', bgColor: 'bg-yellow-50', textColor: 'text-yellow-600' }
   ];
 
   const features = [
