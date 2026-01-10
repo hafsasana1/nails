@@ -1,11 +1,11 @@
-# Robots.txt for AI Hair Routine Generator
-# https://hairroutinegen.com
+# Robots.txt for Nails Quiz
+# https://nailsquiz.com
 
 User-agent: *
 Allow: /
 
 # Sitemap location
-Sitemap: https://hairroutinegen.com/sitemap.xml
+Sitemap: https://nailsquiz.com/sitemap.xml
 
 # Crawl-delay for polite crawling
 Crawl-delay: 1
