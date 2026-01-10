@@ -7,10 +7,10 @@ const Disclaimer = () => {
   return (
     <>
       <Helmet>
-        <title>Disclaimer - Nail Routine Generator</title>
-        <meta name="description" content="Read Nail Routine Generator's disclaimer to understand the limitations of our nail care advice and recommendations." />
+        <title>Disclaimer - Nails Quiz</title>
+        <meta name="description" content="Read Nails Quiz's disclaimer to understand the limitations of our nail care advice and recommendations." />
         <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://hairroutinegen.com/disclaimer" />
+        <link rel="canonical" href="https://nailsquiz.com/disclaimer" />
       </Helmet>
 
       <div className="min-h-screen bg-white py-12">
@@ -25,14 +25,14 @@ const Disclaimer = () => {
                 <AlertTriangle className="w-8 h-8 text-white" />
               </div>
               <h1 className="text-4xl md:text-5xl font-bold text-gray-900">Disclaimer</h1>
-              <p className="text-gray-600">Last Updated: January 2026</p>
+              <p className="text-gray-600">Last Updated: January 10, 2026</p>
             </div>
 
             <div className="bg-white rounded-2xl shadow-lg p-8 space-y-8">
               <section className="space-y-4">
                 <h2 className="text-2xl font-bold text-gray-900">1. General Information</h2>
                 <p className="text-gray-700 leading-relaxed">
-                  The information provided on Nail Routine Generator ("Website") is for general informational and educational purposes only. All information on the Website is provided in good faith, however, we make no representation or warranty of any kind, express or implied, regarding the accuracy, adequacy, validity, reliability, availability, or completeness of any information on the Website.
+                  The information provided on Nails Quiz ("Website") is for general informational and educational purposes only. All information on the Website is provided in good faith, however, we make no representation or warranty of any kind, express or implied, regarding the accuracy, adequacy, validity, reliability, availability, or completeness of any information on the Website.
                 </p>
               </section>
 
@@ -96,8 +96,8 @@ const Disclaimer = () => {
                   If you have any questions about this Disclaimer, please contact us at:
                 </p>
                 <div className="bg-green-50 p-6 rounded-xl">
-                  <p className="text-gray-700"><span className="font-semibold">Email:</span> support@hairroutinegen.com</p>
-                  <p className="text-gray-700"><span className="font-semibold">Website:</span> hairroutinegen.com</p>
+                  <p className="text-gray-700"><span className="font-semibold">Email:</span> support@nailsquiz.com</p>
+                  <p className="text-gray-700"><span className="font-semibold">Website:</span> nailsquiz.com</p>
                 </div>
               </section>
             </div>

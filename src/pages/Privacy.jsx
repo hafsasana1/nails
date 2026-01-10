@@ -7,10 +7,10 @@ const Privacy = () => {
   return (
     <>
       <Helmet>
-        <title>Privacy Policy - Nail Routine Generator</title>
-        <meta name="description" content="Read Nail Routine Generator's privacy policy to understand how we collect, use, and protect your personal information." />
+        <title>Privacy Policy - Nails Quiz</title>
+        <meta name="description" content="Read Nails Quiz's privacy policy to understand how we collect, use, and protect your personal information." />
         <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://hairroutinegen.com/privacy" />
+        <link rel="canonical" href="https://nailsquiz.com/privacy" />
       </Helmet>
 
       <div className="min-h-screen bg-white py-12">
@@ -26,7 +26,7 @@ const Privacy = () => {
                 <Shield className="w-8 h-8 text-white" />
               </div>
               <h1 className="text-4xl md:text-5xl font-bold text-gray-900">Privacy Policy</h1>
-              <p className="text-gray-600">Last Updated</p>
+              <p className="text-gray-600">Last Updated: January 10, 2026</p>
             </div>
 
             {/* Content */}
@@ -34,7 +34,7 @@ const Privacy = () => {
               <section className="space-y-4">
                 <h2 className="text-2xl font-bold text-gray-900">1. Introduction</h2>
                 <p className="text-gray-700 leading-relaxed">
-                  Welcome to Nail Routine Generator. We respect your privacy and are committed to protecting your personal data. This privacy policy will inform you about how we look after your personal data when you visit our website and tell you about your privacy rights and how the law protects you.
+                  Welcome to Nails Quiz. We respect your privacy and are committed to protecting your personal data. This privacy policy will inform you about how we look after your personal data when you visit our website and tell you about your privacy rights and how the law protects you.
                 </p>
               </section>
 
@@ -115,7 +115,7 @@ const Privacy = () => {
                   If you have any questions about this privacy policy or our privacy practices, please contact us at:
                 </p>
                 <div className="bg-yellow-50 p-6 rounded-xl">
-                  <p className="text-gray-700 font-semibold">Email: privacy@hairroutinegen.com</p>
+                  <p className="text-gray-700 font-semibold">Email: support@nailsquiz.com</p>
                   <p className="text-gray-700">We aim to respond to all legitimate requests within one month.</p>
                 </div>
               </section>
