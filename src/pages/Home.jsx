@@ -181,20 +181,20 @@ const Home = () => {
   return (
     <>
       <Helmet>
-        <title>Nail Quiz - Find Your Perfect Nail Style | NailsQuiz.com</title>
-        <meta name="title" content="Nail Quiz - Find Your Perfect Nail Style | NailsQuiz.com" />
+        <title>Nails Quiz - Find Your Perfect Nail Style</title>
+        <meta name="title" content="Nails Quiz - Find Your Perfect Nail Style" />
         <meta name="description" content="Take our free nail quiz to discover your perfect nail shape, type, colors, and designs. Get personalized recommendations based on your unique features and style." />
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
         <link rel="canonical" href="https://nailsquiz.com/" />
         
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://nailsquiz.com/" />
-        <meta property="og:title" content="Nail Quiz - Find Your Perfect Nail Style | NailsQuiz.com" />
+        <meta property="og:title" content="Nails Quiz - Find Your Perfect Nail Style" />
         <meta property="og:description" content="Take our free nail quiz to discover your perfect nail shape, type, colors, and designs. Get personalized recommendations based on your unique features and style." />
-        <meta property="og:site_name" content="NailsQuiz.com" />
+        <meta property="og:site_name" content="Nails Quiz" />
         
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Nail Quiz - Find Your Perfect Nail Style | NailsQuiz.com" />
+        <meta name="twitter:title" content="Nails Quiz - Find Your Perfect Nail Style" />
         <meta name="twitter:description" content="Take our free nail quiz to discover your perfect nail shape, type, colors, and designs. Get personalized recommendations based on your unique features and style." />
         
         <script type="application/ld+json">

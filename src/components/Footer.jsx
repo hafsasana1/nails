@@ -48,10 +48,7 @@ const Footer = () => {
               <Logo className="w-8 h-8" />
               <div className="flex flex-col">
                 <span className="text-base font-bold bg-gradient-to-r from-pink-400 via-purple-400 to-pink-400 bg-clip-text text-transparent">
-                  NailsQuiz
-                </span>
-                <span className="text-[9px] font-semibold tracking-wider uppercase bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent">
-                  .com
+                  Nails Quiz
                 </span>
               </div>
             </div>
@@ -150,7 +147,7 @@ const Footer = () => {
             <p className="flex items-center gap-1.5">
               <span>&copy; {new Date().getFullYear()}</span>
               <span className="bg-gradient-to-r from-pink-400 to-purple-400 bg-clip-text text-transparent font-medium">
-                NailsQuiz.com
+                Nails Quiz
               </span>
               <span>All rights reserved.</span>
             </p>

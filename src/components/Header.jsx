@@ -49,10 +49,7 @@ const Header = () => {
             </motion.div>
             <div className="flex flex-col">
               <span className="text-lg md:text-xl font-bold bg-gradient-to-r from-pink-500 via-purple-500 to-pink-400 bg-clip-text text-transparent leading-tight">
-                NailsQuiz
-              </span>
-              <span className="text-[9px] md:text-[10px] font-semibold tracking-wider uppercase -mt-0.5 bg-gradient-to-r from-purple-500 via-pink-500 to-purple-400 bg-clip-text text-transparent">
-                .com
+                Nails Quiz
               </span>
             </div>
           </Link>
